@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap');
+/* Wealth edition only: heavy type, layered outlines and a metallic cabinet. */
+.wealth{font-weight:700;--line:#ecc96c8c;--accent:#ffdc7e;--accent2:#ba7420}
+.wealth .phone{border:3px solid #ba863e;box-shadow:0 0 0 2px #211319,0 0 0 5px #ebc474,0 0 0 9px #171522,0 15px 70px #0009;background:radial-gradient(ellipse at 50% 0,#60502955,transparent 50%),linear-gradient(145deg,#242439,#101422 65%)}
+.wealth #start .hero{padding-top:10px}.wealth h1{margin:12px 0 32px;line-height:1.16;text-shadow:none;letter-spacing:0}
+.pachi-logo{display:block}.pachi-title-line{display:block;position:relative;isolation:isolate;width:max-content;margin:0 auto;font:900 clamp(80px,24vw,112px)/1.25 'Dela Gothic One',var(--sans);letter-spacing:.035em;transform:rotate(-3deg)}
+.pachi-title-line+ .pachi-title-line{font-size:clamp(57px,18vw,84px);margin-top:2px;transform:rotate(-3deg)}
+.pachi-title-edge,.pachi-title-rim,.pachi-title-face{display:block;white-space:nowrap}
+.pachi-title-edge,.pachi-title-rim{position:absolute;inset:0;paint-order:stroke fill}
+.pachi-title-edge{z-index:-2;color:#3b1008;-webkit-text-stroke:15px #3b1008;text-shadow:3px 7px 0 #12070d,0 10px 0 #0b0711,0 0 25px #ed9b4d55}
+.pachi-title-rim{z-index:-1;color:#fff1af;-webkit-text-stroke:8px #fbe3a3;filter:drop-shadow(0 3px 0 #8d4e10)}
+.pachi-title-face{position:relative;color:#ffc638;background:linear-gradient(180deg,#fffddd 0%,#ffe87c 25%,#ffb208 45%,#fff8ba 50%,#f9c02e 59%,#e87900 77%,#ffe895 100%);background-clip:text;-webkit-text-fill-color:transparent;-webkit-text-stroke:1px #8b3609;filter:drop-shadow(1px 2px 0 #5c1700)}
+.wealth .subtitle{font:900 17px var(--sans);color:#fff2c6;letter-spacing:.04em;text-shadow:2px 2px #26101c,-1px -1px #26101c}
+.wealth .kicker{font-weight:700;font-size:12px;color:#ffe9a5;text-shadow:1px 2px #21101a}
+.wealth .intro,.wealth .field>span,.wealth .goal,.wealth .scene,.wealth .story,.wealth .relationship,.wealth .helper{font-weight:900}
+.wealth .intro{color:#e4dbcb;font-size:12px}.wealth .goal{color:#f2dfae}.wealth .nav{font-weight:900;color:#d9c9aa}.wealth .scene{color:#e3d7bc;font-size:12px}
+.wealth .edition{border:2px solid #e5be61;color:#ffdf8c;background:#2e1d16;box-shadow:0 0 0 2px #100e16,inset 0 0 0 1px #fff2b022;font-weight:900}
+.wealth .seal:before,.wealth .seal:after{border-width:5px;box-shadow:0 0 0 2px #462b14,inset 0 0 0 2px #462b14,0 0 17px #f1bb3a33}
+.wealth .mini-reel{border:2px solid #cba25b;box-shadow:0 0 0 2px #100f18,inset 0 0 0 1px #fff0a529;background:linear-gradient(#403628,#131928)}
+.wealth .mini-reel span{font-weight:900;color:#fff0cd}.wealth .mini-reel b{font-weight:700;text-shadow:2px 2px #5b2a00,-1px -1px #5b2a00,0 0 10px #ffc93633}
+.wealth input{font-weight:700;border:2px solid #b99d65;box-shadow:0 0 0 2px #11101c,inset 0 2px 6px #0008}.wealth input::placeholder{font-weight:700}
+.wealth .primary{border:3px solid #fff0a7;background:linear-gradient(#ffea9b,#e9ad3e 45%,#b96c19 48%,#e6a43e 80%,#f4c574);box-shadow:0 0 0 2px #7d3610,0 0 0 5px #2a1620,0 5px 0 5px #0f0b17,inset 0 0 0 2px #bc7b21;color:#fff8da;text-shadow:2px 2px 0 #6b2303,-1px -1px 0 #6b2303;font-weight:900}
+.wealth .primary b{font:900 21px var(--sans);-webkit-text-stroke:.5px #fff8dc;paint-order:stroke fill;text-shadow:2px 0 #77300a,-2px 0 #77300a,0 2px #77300a,0 -2px #77300a,2px 3px #4b1608}.wealth .primary small{font-weight:900;color:#fff3cc}
+.wealth .cabinet{border:3px solid #e4b351;box-shadow:0 0 0 2px #4d2b10,0 0 0 5px #fff0b35c,0 0 0 8px #17101a,0 15px 35px #0008,inset 0 0 0 3px #0008;background:linear-gradient(145deg,#8b622f,#1a1622 38%,#12182c 65%,#5e3d22);padding:12px}
+.wealth .marquee{font-weight:900;color:#ffecaf}.wealth .marquee b{font-weight:700;color:#f2d896}
+.wealth .reel{border:2px solid #d4b778;box-shadow:0 0 0 1px #302116,inset 0 0 0 1px #fff1c322;background:linear-gradient(#30334c,#171e30)}
+.wealth .reel header{font-weight:900;color:#fff3d7;text-shadow:1px 2px #100b17}.wealth .grade{font-weight:700}.wealth .gain{font-weight:700;-webkit-text-stroke:.5px currentColor;paint-order:stroke fill;filter:drop-shadow(2px 3px 0 #060717)}
+.wealth .reel footer{font-weight:900;color:#d9d6e0}.wealth .value{font-weight:700;color:#fff7e6}.wealth .window{border-block:2px solid #bca67655}
+.wealth .age-line{font-weight:900;text-shadow:2px 2px #492812}.wealth .age-line strong{font-weight:700;text-shadow:2px 3px #4b1e07,-1px -1px #fff0a744}.wealth .metric strong{font-weight:700;text-shadow:2px 3px #4b1e07}.wealth .metric small{font-weight:900;color:#e8d7ad}
+.wealth .story{border:2px solid #d8b96e;border-left:5px solid #ffe294;box-shadow:0 0 0 2px #1c101b,inset 0 0 0 1px #fff5b818;color:#fff0d8;background:linear-gradient(115deg,#3f3025,#1b1d31);font-size:12px}
+.wealth .rush{font-weight:900;border:3px solid #ffda76;color:#fff4ce;background:linear-gradient(90deg,#6a162d,#a64a1e,#61438d);box-shadow:0 0 0 2px #190d1b,0 0 18px #ffc3304d;text-shadow:2px 2px #400c24;font-size:13px;margin-bottom:20px}
+.wealth .choice{border:2px solid #b5944d;box-shadow:0 0 0 2px #100e1c}.wealth .choice b{font-weight:900}.wealth .choice small,.wealth .choice>span{font-weight:700}
+.wealth .result-title,.wealth .history-title{font-weight:900;text-shadow:2px 2px #30100b,-1px -1px #30100b}.wealth .result-card{border:3px solid #e9c273;box-shadow:0 0 0 2px #5b3519,0 0 0 5px #f6d78366,0 0 0 9px #18121e,0 16px 40px #0008}.wealth .result-stats>div{border:2px solid #ac8b4c}.wealth .result-stats span,.wealth .result-subtitle,.wealth .result-detail{font-weight:900}
+.wealth .disclaimer,.wealth .start-footer,.wealth .text-button,.wealth .result-top,.wealth .history p{font-weight:700}
+@media(max-width:380px){.pachi-title-line{font-size:clamp(75px,24vw,90px)}.pachi-title-line+.pachi-title-line{font-size:clamp(56px,18vw,67px)}.pachi-title-edge{-webkit-text-stroke:12px}.pachi-title-rim{-webkit-text-stroke:6px}.wealth .reel header{padding-inline:4px;font-size:10px}.wealth .primary b{font-size:18px}}
+/* Each choice has its own world, with a full-width photographic preview. */
+.wealth .choice--photo{padding:0;overflow:hidden;border:3px solid #cda65c;background:linear-gradient(140deg,#332b20,#151a2c);box-shadow:0 0 0 2px #160d18,inset 0 0 0 1px #fff3b52b}
+.wealth .choice-photo{display:block;width:100%;height:126px;object-fit:cover;object-position:50% 44%;border-bottom:3px solid #cda65c;transition:filter .2s}
+.wealth .choice--photo .choice-body{display:block;padding:12px 14px 13px;text-align:left;color:#fff2d8;font-size:13px}
+.wealth .choice--photo .choice-body b{font:900 14px/1.65 var(--sans);text-shadow:1px 2px #21101b}
+.wealth .choice--photo .choice-body small{margin:4px 0 8px;color:#e7cf9b;font-size:10px;font-weight:900}
+.wealth .choice--photo .choice-hint{display:block;color:#ffe295;font-size:10px;font-weight:900}
+.wealth .choice--photo:hover:not(:disabled){border-color:#ffe29c;box-shadow:0 0 0 2px #160d18,0 0 18px #e6b74735}
+.wealth .choice--photo.selected{border-color:#ffdf8f;background:linear-gradient(140deg,#5b421f,#292338)}
+.wealth .choice--photo:disabled:not(.selected){opacity:.45}
+.wealth .choice--photo:disabled:not(.selected) .choice-photo{height:74px;filter:saturate(.35)}
+@media(max-height:720px){.wealth .choice-photo{height:100px}.wealth .choice--photo .choice-body{padding:9px 12px}.wealth .choice--photo .choice-body small{margin:3px 0 5px}}
+/* Protagonist selection is part of the entry form, defaulting to male. */
+.wealth .gender-picker{margin:0 0 19px;padding:0;border:0;min-width:0}
+.wealth .gender-picker legend{font-size:13px;font-weight:900;margin-bottom:9px;letter-spacing:.06em}
+.wealth .gender-picker>div{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wealth .gender-picker label{position:relative;display:flex;justify-content:center;align-items:center;min-height:52px;border:2px solid #917445;border-radius:8px;background:linear-gradient(#323347,#191d2e);color:#d0c8c0;font-size:19px;font-weight:900;cursor:pointer;box-shadow:0 0 0 2px #120d19}
+.wealth .gender-picker input{position:absolute;width:1px;height:1px;opacity:0;margin:0;padding:0;border:0;box-shadow:none}
+.wealth .gender-picker label:has(input:checked){border-color:#ffe4a1;color:#fff1ca;background:linear-gradient(#886530,#61411c);box-shadow:0 0 0 2px #372016,inset 0 0 0 2px #fff0a72e,0 0 15px #fbcf5b20}
+.wealth .gender-picker label:has(input:checked)::after{content:'✓';position:absolute;right:11px;top:8px;font-size:12px;color:#ffe3a4}
+.wealth .gender-picker label:has(input:focus-visible){outline:3px solid #fff1bf;outline-offset:4px}
+/* The face focal point is centered in the card, not just the source image. */
+.wealth .choice-media{display:block;position:relative;height:148px;overflow:hidden;border-bottom:3px solid #cda65c;background:#1b1d27}
+.wealth .choice-media .choice-photo{position:absolute;left:50%;top:50%;width:var(--photo-zoom,150%);max-width:none;height:auto;object-fit:initial;object-position:initial;border:0;transform:translate(calc(-100% * var(--face-x,.5)),calc(-100% * var(--face-y,.35)))}
+.wealth .choice--photo .choice-body b{font:900 20px/1.5 var(--sans);letter-spacing:.015em}
+.wealth .choice--photo .choice-body small{font-size:12px;margin-top:7px}
+.wealth .choice--photo .choice-hint{font-size:12px}
+.wealth .choice--photo:disabled:not(.selected) .choice-media{height:86px}
+.wealth .choice--photo:disabled:not(.selected) .choice-photo{height:auto}
+/* The party milestone is presented as a personal invitation. */
+.wealth #eventDialog[data-scene='invitation']{position:fixed;inset:0;margin:auto;border:6px double #b78c43;background:linear-gradient(135deg,#e9d9b352,transparent 28%),linear-gradient(315deg,#e9d9b352,transparent 28%),repeating-linear-gradient(0deg,#fff9ee 0 3px,#fbf3e4 3px 4px);color:#402d20;box-shadow:0 0 0 3px #f3dfb2,0 25px 90px #000a,inset 0 0 0 5px #fffaf0;padding:28px 20px}
+.wealth #eventDialog[data-scene='invitation']::before{content:'招';position:absolute;right:19px;top:17px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 25%,#bc5547,#78271f 70%);border:3px double #db8c71;color:#f7d4b2;box-shadow:1px 3px 0 #61251d44;transform:rotate(12deg);font:900 20px var(--serif)}
+.wealth #eventDialog[data-scene='invitation'] .eyebrow{color:#94703c;font-weight:900;letter-spacing:.16em}
+.wealth #eventDialog[data-scene='invitation'] h2{font:900 28px/1.65 var(--serif);color:#533820;padding-right:24px;border-bottom:2px solid #c6a66d;padding-bottom:13px;margin-bottom:12px}
+.wealth #eventDialog[data-scene='invitation']>p{color:#795c3d;font-weight:700}
+.wealth #eventDialog[data-scene='invitation'] .choice--photo{border-color:#b99657;background:#fffbf3;box-shadow:0 0 0 2px #ddcba544}
+.wealth #eventDialog[data-scene='invitation'] .choice-body b{color:#493121;text-shadow:none}
+.wealth #eventDialog[data-scene='invitation'] .choice-body small{color:#87602e}
+.wealth #eventDialog[data-scene='invitation'] .choice-hint{color:#956c29}
+.wealth #eventDialog[data-scene='invitation'] .choice--photo.selected{background:#fff0cf;border-color:#b67f25}
+@media(max-height:720px){.wealth .choice-media{height:124px}.wealth .choice--photo .choice-body b{font-size:19px}}
+/* A unified reel face: labels and big numbers, without horizontal dividers. */
+.wealth #story{display:none}
+.wealth #eventResult{display:none!important}
+.wealth .reel{background:radial-gradient(ellipse at 50% 40%,#263852,#101725 78%)}
+.wealth .reel header{font-size:clamp(14px,3.8vw,18px);font-weight:900;justify-content:center;gap:7px;padding:10px 5px 3px}
+.wealth .reel .grade{font-size:13px;opacity:.8}
+.wealth .window{background:none;border:0;box-shadow:none;height:clamp(78px,22vw,102px)}
+.wealth .window::after{display:none}
+.wealth .gain{font-size:clamp(43px,13.7vw,65px);line-height:1;font-weight:700}
+.wealth .reel footer{border:0;padding-top:0;padding-bottom:8px}
+.wealth .value{font-size:24px}
+.wealth .mini-reel span{font-size:13px}.wealth .mini-reel b{font-size:35px}
+.wealth .metrics{grid-template-columns:1fr 1.2fr;margin-top:25px;margin-bottom:20px;gap:10px}
+.wealth .metric{gap:9px;align-items:center}
+.wealth .metric small{min-width:3em;max-width:none;flex-shrink:0;text-align:center;font-size:12px;line-height:1.5;letter-spacing:.04em}
+.wealth #spin{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;width:114px;height:114px;min-height:114px;margin:23px auto 0;padding:0;border:4px solid #ffe5a5;border-radius:50%;background:radial-gradient(circle at 35% 22%,#ffb39a 0,#f75d4b 21%,#cb211b 52%,#710c12 85%);box-shadow:0 0 0 3px #825124,0 0 0 7px #f7d795,0 0 0 10px #231721,0 8px 0 10px #0d0c15,inset 0 3px 4px #ffffffa3,inset 0 -8px 8px #4d0712,0 13px 25px #0007;transform:none}
+.wealth #spin:active{transform:translateY(3px);box-shadow:0 0 0 3px #825124,0 0 0 7px #f7d795,0 0 0 10px #231721,0 5px 0 10px #0d0c15,inset 0 1px 6px #ffffff55,inset 0 -5px 8px #4d0712}
+.wealth #spin>span:first-child{display:none}
+.wealth #spin b{font:900 27px/1.4 var(--sans);-webkit-text-stroke:.5px #fff0cc;paint-order:stroke fill;text-shadow:2px 2px #6b050a,-1px -1px #6b050a;color:#fff4de}
+.wealth #spin small{font-size:8px;line-height:1.5;font-weight:900;letter-spacing:0;max-width:82px;white-space:normal;margin:4px auto 0;color:#ffdeca}
+.wealth .helper{margin-top:27px;font-size:9px}

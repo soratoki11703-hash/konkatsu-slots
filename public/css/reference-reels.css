@@ -1,0 +1,58 @@
+/* Number, strip, glow and stop motion ported from the captured yakyu-slot CSS.
+   The surrounding Japanese cabinet and the six marriage stats are retained. */
+.wealth{--ref-width:min(calc(100vw - 18px),480px)}
+.wealth .reels{container-type:normal}
+.wealth .reference-reel{--t0:#5a6687;--t1:#e6ecfb;--t2:#39aaff;--t3:#2fdc80;--t4:#ff3b52;--gold:#ffc93c;--goldgrad:linear-gradient(180deg,#fff7c9 0%,#ffe066 30%,#ffa20d 58%,#ffe98a 82%,#fff7c9 100%);--rainbow:linear-gradient(100deg,#ff3d6e,#ff9a3d,#ffe14a,#3dff9a,#3dc8ff,#9a6bff,#ff3d6e,#ff9a3d,#ffe14a);--edge:var(--t0);display:flex;flex-direction:column;gap:5px;min-width:0;min-height:0;padding:0;border:2px solid var(--edge);border-radius:8px;background:linear-gradient(#14172b,#0b1020);box-shadow:0 0 10px color-mix(in srgb,var(--edge) 30%,transparent);overflow:hidden}
+.wealth .reference-reel::before{display:none}
+.wealth .reference-reel[data-tier='1']{--edge:var(--t1)}
+.wealth .reference-reel[data-tier='2']{--edge:var(--t2)}
+.wealth .reference-reel[data-tier='3']{--edge:var(--t3)}
+.wealth .reference-reel[data-tier='4']{--edge:#ff5468}
+.wealth .reference-reel[data-tier='5']{--edge:var(--gold);border-color:var(--edge);background:linear-gradient(#241c14,#0b1020);box-shadow:0 0 15px #ffc93c66}
+.wealth .reference-reel[data-tier='6']{--edge:#fff;border-color:transparent;background:linear-gradient(#14172b,#0b1020) padding-box,var(--rainbow) border-box;box-shadow:0 0 18px #e3aaff88}
+.wealth .reference-reel .rhead{display:flex;align-items:center;justify-content:space-between;gap:3px;padding:7px 5px 2px;line-height:1.1;min-height:27px}
+.wealth .reference-reel .rname{font:900 clamp(10px,3.5vw,14px)/1.2 var(--sans);white-space:nowrap;color:#fff2d8;text-shadow:none}
+.wealth .reference-reel .pl-main{display:flex;align-items:center;gap:3px}
+.wealth .reference-reel .grade{display:inline;font:700 10px/1 var(--num);color:#a7b4cc;opacity:1}
+.wealth .reference-reel .value{font-family:var(--num);font-weight:600;font-size:clamp(16px,calc(var(--ref-width) * .046),19px);line-height:1;color:#fff;text-shadow:none}
+.wealth .reference-reel .win{position:relative;flex:none;height:100px;min-height:0;border:0;border-radius:6px;overflow:hidden;background:linear-gradient(180deg,#01040a 0%,#0a1426 26%,#101d36 50%,#0a1426 74%,#01040a 100%);box-shadow:inset 0 0 0 1px rgba(225,191,121,.26),inset 0 14px 14px -4px rgba(0,0,0,.95),inset 0 -14px 14px -4px rgba(0,0,0,.95)}
+.wealth .reference-reel .strip{position:absolute;left:0;right:0;top:-55%;height:210%;display:flex;flex-direction:column;will-change:transform;animation:none;filter:none}
+.wealth .reference-reel .cell{flex:0 0 33.3333%;min-height:0;display:flex;align-items:center;justify-content:center;font-family:var(--num);font-weight:700;font-size:clamp(40px,calc(var(--ref-width) * .15),60px);line-height:1;letter-spacing:.01em;color:var(--t1);opacity:.2;transform:scale(.6)}
+.wealth .reference-reel .cell.mid{opacity:1;transform:none}
+.wealth .reference-reel .cell.t0{color:var(--t0)}
+.wealth .reference-reel .cell.t1{color:var(--t1)}
+.wealth .reference-reel .cell.t2{color:var(--t2);text-shadow:0 0 16px rgba(57,170,255,.85)}
+.wealth .reference-reel .cell.t3{color:var(--t3);text-shadow:0 0 16px rgba(47,220,128,.85)}
+.wealth .reference-reel .cell.t4{color:#ff5468;text-shadow:0 0 18px rgba(255,59,82,1)}
+.wealth .reference-reel .cell b{position:static;inset:auto;font:inherit;display:block;visibility:visible;filter:none;-webkit-text-stroke:0;background:none;color:inherit;text-shadow:inherit;animation:none}
+.wealth .reference-reel .cell.t5 b{background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 9px rgba(255,190,40,.95))}
+.wealth .reference-reel .cell.t6 b{background:var(--rainbow);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:refFlow 1.1s linear infinite;filter:drop-shadow(0 0 10px rgba(255,255,255,.9));will-change:opacity}
+.wealth .reference-reel .win.spinning .strip{top:0;height:840%;animation:refReelSpin .24s linear infinite;filter:blur(3px)}
+.wealth .reference-reel .win.spinning .cell{flex-basis:8.3333%;opacity:.7;transform:scale(.8)}
+.wealth .reference-reel .win.land .strip{animation:refReelLand .34s cubic-bezier(.2,1.5,.35,1)}
+.wealth .reference-reel .win.land .cell.mid{animation:refSymPop .5s cubic-bezier(.2,1.8,.3,1)}
+.wealth .reference-reel .win::after{content:'';display:block;position:absolute;inset:0;border-radius:6px;pointer-events:none;opacity:0}
+.wealth .reference-reel .win[data-t='2']::after{opacity:1;box-shadow:inset 0 0 0 1px var(--t2),inset 0 0 24px rgba(57,170,255,.38)}
+.wealth .reference-reel .win[data-t='3']::after{opacity:1;box-shadow:inset 0 0 0 1px var(--t3),inset 0 0 24px rgba(47,220,128,.42)}
+.wealth .reference-reel .win[data-t='4']{background:radial-gradient(90% 70% at 50% 50%,#5a0014 0%,#22000a 60%,#000 100%)}
+.wealth .reference-reel .win[data-t='4']::after{opacity:1;box-shadow:inset 0 0 0 1.5px var(--t4),inset 0 0 32px rgba(255,59,82,.62)}
+.wealth .reference-reel .win[data-t='5']{background:radial-gradient(90% 70% at 50% 50%,#8a5400 0%,#2a1700 60%,#000 100%)}
+.wealth .reference-reel .win[data-t='5']::after{opacity:1;box-shadow:inset 0 0 0 1.5px var(--gold),inset 0 0 36px rgba(255,201,60,.8)}
+.wealth .reference-reel .win[data-t='6']{background:radial-gradient(90% 70% at 50% 50%,#3a0a6a 0%,#061a44 60%,#000 100%)}
+.wealth .reference-reel .win-ring{display:none}
+.wealth .reference-reel .win[data-t='6'] .win-ring{display:block;position:absolute;inset:0;border-radius:6px;padding:2px;overflow:hidden;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;z-index:2}
+.wealth .reference-reel .win[data-t='6'] .win-ring::before{content:'';position:absolute;top:0;bottom:0;left:0;width:400%;background:var(--rainbow);background-size:75% 100%;animation:refFlowT .5s linear infinite}
+.wealth .reference-reel .win[data-t='6']::after{opacity:1;box-shadow:inset 0 0 44px rgba(255,255,255,.5)}
+.wealth .reference-reel .gauge{height:3px;margin:0 1px;background:#0a1322;flex:none}
+@keyframes refReelSpin{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+@keyframes refReelLand{0%{transform:translateY(-30%)}60%{transform:translateY(4%)}100%{transform:none}}
+@keyframes refSymPop{0%{transform:scale(.55)}45%{transform:scale(1.28)}100%{transform:none}}
+@keyframes refFlow{to{background-position:-300% 0}}
+@keyframes refFlowT{from{transform:translateX(-75%)}to{transform:none}}
+@media(max-width:900px){.wealth .reference-reel .win{height:80px}.wealth .reference-reel .rname{font-size:clamp(10px,3.5vw,13px)}.wealth .reference-reel .grade{font-size:9px}.wealth .reference-reel .rhead{padding:6px 4px 1px;min-height:24px}.wealth .reference-reel .value{font-size:16px}}
+@media(max-width:360px){.wealth .reference-reel .grade{display:none}}
+@media(max-height:700px) and (max-width:900px){.wealth .reference-reel .win{height:65px}.wealth #play{padding-top:10px}.wealth #play .nav{margin-bottom:6px}.wealth .cabinet{padding-bottom:24px}.wealth .metrics{margin-top:7px;padding-block:6px}.wealth .metric strong{font-size:32px}}
+@media(prefers-reduced-motion:reduce){.wealth .reference-reel .win .strip,.wealth .reference-reel .cell{animation:none!important;filter:none}}
+
+.wealth .reference-reel .value.bump{animation:refValBump .28s ease-out}
+@keyframes refValBump{40%{transform:translateY(-4px);color:var(--gold)}}

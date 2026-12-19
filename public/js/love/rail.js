@@ -1,0 +1,3 @@
+// Lamp structure and painting follow the captured baseball rail implementation.
+export function buildWealthRail(){return [['小学校',3],['青春',3],['社会人',6]].map(([label,n])=>`<div class="grp" style="flex:${n}"><div class="lamps">${'<i class="lamp"><i class="lf"></i><i class="lr"></i></i>'.repeat(n)}</div><span class="glabel">${label}</span></div>`).join('');}
+export function paintWealthRail(rail,now,tiers,rushYears){rail.querySelectorAll('.lamp').forEach((el,i)=>{el.className='lamp'+(i===now?' now':'')+(rushYears[i]?' rush':'');if(tiers[i]!=null)el.dataset.t=String(tiers[i]);else delete el.dataset.t;});}

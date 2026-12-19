@@ -1,0 +1,83 @@
+/* プレイ結果と結末見本は、同じ白い用紙にまとめる。 */
+body.wealth #result.story-report {
+  --rose:#9d394e; --ink:#392f2e; --muted:#745e58; --rule:#ebded7;
+  --reading:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif;
+  display:block; padding:0; margin:0; overflow:hidden; background:#fffdfb; color:var(--ink);
+  text-shadow:none; text-align:left; animation:none; font-family:var(--sans);
+}
+body.wealth #result.story-report[hidden]{display:none}
+.wealth #result.story-report .res-scroll {
+  box-sizing:border-box;height:100%;width:100%;overflow-y:auto;overscroll-behavior:contain;
+  padding:max(17px,env(safe-area-inset-top),var(--mock-safe-top,0px)) 0 max(22px,env(safe-area-inset-bottom));
+  scrollbar-width:thin;scrollbar-color:#e6d3ca transparent;
+}
+.wealth #result .report-wrap {margin:0 clamp(16px,5cqw,24px)}
+.story-report :is(h2,p,dl,dd,ol) {padding:0;margin:0}
+.story-report .report-header {
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font-size:12px;line-height:1.6;letter-spacing:.09em;font-weight:700;
+  color:var(--rose);border-bottom:1px solid var(--rule);padding:0 0 12px;
+}
+.story-report #resultCount {font-weight:500;letter-spacing:.04em;font-size:11px;color:var(--muted)}
+.story-report .report-intro {text-align:center;padding:20px 0 14px}
+.story-report .report-art {
+  display:flex;justify-content:center;align-items:center;gap:16px;
+  margin-bottom:17px;color:#c99960;
+}
+.story-report .report-art::before,.story-report .report-art::after {
+  content:'✦';font:16px/1 Georgia,serif;flex:1;text-align:right;
+  background:linear-gradient(to left,#d9b887,transparent) no-repeat left center / calc(100% - 20px) 1px;
+}
+.story-report .report-art::after {transform:scaleX(-1)}
+.wealth #result.story-report #endingImage {
+  display:block;position:static;width:clamp(146px,46cqw,198px);height:auto;aspect-ratio:1;
+  object-fit:contain;border-radius:14px;background:#f8f0ea;
+  outline:1px solid #ddbe93;outline-offset:4px;box-shadow:0 6px 18px #743a3014;
+}
+.story-report .report-label {
+  display:flex;justify-content:center;color:var(--rose);font-weight:600;gap:9px;
+  align-items:center;font-size:12px;line-height:1.5;letter-spacing:.05em;
+}
+.story-report #resultRarity {border-left:1px solid #cfb29b;padding-left:9px}
+.wealth #result.story-report #resultTitle {
+  margin:5px 0;color:var(--ink);text-shadow:none;outline:0;letter-spacing:.035em;
+  font:700 clamp(21px,6.1cqw,26px)/1.4 var(--reading) !important;
+  overflow-wrap:anywhere;text-wrap:balance;word-break:auto-phrase;
+}
+.story-report #resultName {color:var(--muted);font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+.story-report .report-story {
+  text-align:left;line-break:strict;overflow-wrap:anywhere;text-wrap:balance;word-break:auto-phrase;font-weight:500;
+  color:#53433e;font-size:clamp(13px,3.6cqw,15px);line-height:1.85;padding:0 2px 16px;
+}
+.story-report #resultScene {
+  color:var(--ink);font:600 clamp(16px,4.45cqw,19px)/1.8 var(--reading);
+  margin:8px 0;letter-spacing:.015em;
+}
+.story-report .report-numbers {
+  display:grid;grid-template-columns:1fr 1.2fr 1fr;
+  padding:12px 0 10px;background:#f8f1ed;border-radius:12px;
+}
+.story-report .report-numbers div {text-align:center;min-width:0}
+.story-report .report-numbers div+div {border-left:1px solid #e2d1c9}
+.story-report .report-numbers dt {color:#6b544e;font-size:clamp(10px,2.9cqw,12px);line-height:1.5;font-weight:500}
+.story-report .report-numbers dd {color:var(--rose);font-weight:600;font-size:12px;line-height:1.35;margin-top:4px}
+.story-report .report-numbers b {font:600 clamp(22px,6.6cqw,29px)/1 Georgia,serif}
+.story-report #resultBest {margin-right:5px;font-size:clamp(11px,3.1cqw,13px)}
+.story-report .report-breakdown {margin:0;text-align:center}
+.story-report .report-breakdown summary {cursor:pointer;list-style:none;font-size:12px;color:#6f514a;line-height:1.6;padding:13px 0 14px}
+.story-report summary::-webkit-details-marker {display:none}
+.story-report summary::after {content:'＋';color:var(--rose);margin-left:6px;font-weight:700}
+.story-report details[open] summary::after {content:'−'}
+.report-abilities {display:flex;align-items:center;justify-content:space-around;gap:15px}
+.story-report #resultRadar {width:37%;max-width:135px}
+.story-report #resultRadar :is(.web,.spoke) {stroke:#d8c0b5;stroke-width:1.6;fill:none}
+.story-report #resultRadar .shape {stroke:#9d394e;stroke-width:3;fill:#b5476238}
+.story-report #resultStats {width:52%;font-size:12px}
+.story-report #resultStats div {display:grid;grid-template-columns:1fr 24px 30px;line-height:1.9;text-align:left}
+.story-report #resultStats b {color:var(--rose)!important}
+.story-report #resultStats i {font-style:normal;text-align:right}
+.wealth #result.story-report #story-edition {display:block;position:static;width:100%}
+body.wealth:has(#result:not([hidden])) {background:#f3ede9}
+.wealth .phone:has(#result:not([hidden])) {background:#fffdfb;box-shadow:0 6px 38px #61341d1a}
+.wealth .phone:has(#result:not([hidden]))::before,
+.wealth .phone:has(#result:not([hidden]))::after {display:none}

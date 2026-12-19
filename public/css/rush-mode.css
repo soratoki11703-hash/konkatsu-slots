@@ -1,0 +1,26 @@
+/* Native focus outlines and old painted band surfaces must never become a box. */
+.wealth #cutinDialog,.wealth #rushArrival,.wealth #ladderPanel{outline:none!important}
+.wealth #cutinDialog{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible}
+.wealth #cutinDialog .cutin-scene{background:none!important;border:0!important;box-shadow:none!important;outline:none!important}
+.wealth #cutinDialog .cutin-scene::before,.wealth #cutinDialog .cutin-scene::after{content:none!important}
+.wealth #cutinDialog:not(.is-playing) .cutin-scene{visibility:hidden}
+.wealth #rushArrival{border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.wealth #rushArrival .rush-arrival-stage{animation:none!important;background:transparent;box-shadow:none}
+.wealth #rushArrival::backdrop{background:#070915b3}
+/* The whole playing surface changes for every boosted turn. */
+.wealth .phone.rush-active #play{background:linear-gradient(#1e0b3b66,#100b25cc),url('/assets/love/pachi-rainbow-burst.png') center/100% 100% no-repeat}
+.wealth.childhood .phone.rush-active #play{background-image:linear-gradient(#3a143d55,#160b29cc),url('/assets/love/first-journey/romance-burst.jpg')}
+.wealth .phone.rush-active .cabinet{background:linear-gradient(150deg,#3a164bd9,#121132ed);border-color:#fff1b4;box-shadow:0 0 25px #f191ff66,inset 0 0 24px #be87ff22}
+.wealth .phone.rush-active .cabinet::after{border:3px solid transparent;border-image:linear-gradient(135deg,#ffe49c,#ff9dd8,#a6f5ff,#ffefa5,#ceadff) 1;box-shadow:0 0 12px #edb5ff88;background:none}
+.wealth .phone.rush-active .reference-reel{background:linear-gradient(#4a255c,#13152c);border-color:#efd2ff99;box-shadow:0 0 12px #d79bff55}
+.wealth .phone.rush-active .reference-reel .win{background:radial-gradient(ellipse at 50% 40%,#26193c,#070919 80%)}
+.wealth .phone.rush-active .age-line strong{color:#fff0be;text-shadow:0 0 20px #ff9eedaa,0 3px 0 #531456}
+.wealth .phone.rush-active .scene,.wealth .phone.rush-active .player-name{color:#fff1d8;text-shadow:0 2px 3px #10091c}
+.wealth .phone.rush-active .marquee{color:#ffedbb;text-shadow:0 0 9px #e594ff;font-weight:900}
+.wealth .phone.rush-active #spin{filter:drop-shadow(0 0 12px #f7a0e6)}
+.wealth .phone.rush-active .slot-tools button{border-color:#ffdf9e;background:linear-gradient(#693665,#28183f);color:#fff2cf}
+.wealth .phone.rush-active .reference-rail .glabel{color:#fff0ce}
+.rush-reset{position:absolute;z-index:30;inset:0;background:#020510;opacity:0;pointer-events:none;display:none}
+.phone.rush-ending .rush-reset{display:block;animation:rushReset .5s ease-in-out both}
+@keyframes rushReset{0%{opacity:0}35%,65%{opacity:.8}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.phone.rush-ending .rush-reset{animation:none;opacity:.55}}

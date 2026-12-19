@@ -1,0 +1,15 @@
+/* Shared physical travel: the face moves toward its base, then rebounds. */
+.wealth button,.wealth .gender-picker label,.wealth .region-picker label{touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform 140ms cubic-bezier(.2,1.4,.4,1),box-shadow 140ms ease,filter 140ms ease}
+.wealth button:not(.text-button):not(.spin-button){--press-base:#090c18;box-shadow:0 6px 0 var(--press-base),0 10px 18px #0005,inset 0 1px 0 #ffffff30}
+.wealth #startButton,.wealth #finishButton,.wealth #result .btn-again{--press-base:#4c1026}
+.wealth #eventNext{--press-base:#6c421e}
+.wealth .choice{--press-base:#080b17}
+.wealth .gender-picker label,.wealth .region-picker label{box-shadow:0 5px 0 #080b17}
+.wealth button:not(:disabled):active,.wealth button.is-pressed,.wealth .gender-picker label:active,.wealth .gender-picker label.is-pressed,.wealth .region-picker label:active,.wealth .region-picker label.is-pressed{transform:translateY(6px) scale(.985)!important;box-shadow:0 0 0 var(--press-base,#080b17),inset 0 3px 10px #0006!important;filter:brightness(.88);transition:transform 45ms ease-out,box-shadow 45ms ease-out,filter 45ms ease-out}
+.wealth #spin:not(:disabled):active,.wealth #spin.is-pressed{transform:translateY(7px) scale(.96)!important;box-shadow:none!important;filter:brightness(.9)}
+.wealth #spin .spin-medallion{filter:drop-shadow(0 7px 0 #461222) drop-shadow(0 12px 12px #0008);transition:filter 140ms ease}
+.wealth #spin:active .spin-medallion,.wealth #spin.is-pressed .spin-medallion{filter:drop-shadow(0 1px 0 #461222) drop-shadow(0 3px 5px #0008)}
+.wealth .text-button:not(:disabled):active,.wealth .text-button.is-pressed,.wealth .res-foot button:not(:disabled):active,.wealth .res-foot button.is-pressed{transform:translateY(3px) scale(.97)!important;box-shadow:none!important}
+.wealth button:disabled:not(.is-pressed){transform:none}
+.wealth button:focus-visible,.wealth .gender-picker label:has(input:focus-visible),.wealth .region-picker label:has(input:focus-visible){outline:2px solid #fff2bfb3;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.wealth button,.wealth .gender-picker label,.wealth .region-picker label{transition:none}}

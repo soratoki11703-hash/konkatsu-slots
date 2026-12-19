@@ -1,0 +1,104 @@
+/* Portrait handset composition follows the reference game's 430 × 932 canvas.
+   The cabinet takes all remaining height; the console is a real layout row. */
+body.wealth{margin:0;min-height:0;width:100%;height:100dvh;overflow:hidden;display:grid;place-items:center;background:#06040c}
+.wealth .phone{position:relative;isolation:isolate;container-type:size;width:min(100vw,430px);height:min(100dvh,932px);min-height:0;max-width:430px;margin:0;border:0;border-radius:0;overflow:hidden;box-shadow:none;background:#10091b;user-select:none;-webkit-user-select:none}
+.wealth .screen{position:absolute;inset:0;width:100%;height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.wealth #start,.wealth #result{padding-bottom:max(25px,env(safe-area-inset-bottom))}
+.wealth #play{display:flex;flex-direction:column;gap:1.8cqh;padding:max(2.4cqh,env(safe-area-inset-top),var(--mock-safe-top,0px)) 0 max(2.8cqh,calc(env(safe-area-inset-bottom) + 10px),calc(var(--mock-safe-bottom,0px) + 10px));overflow:hidden;min-height:0;animation:none;transform:none;border-radius:0;background:linear-gradient(#110a2244,#10091b99),url('/assets/love/japan-stage.png') center/cover no-repeat}
+.wealth .slot-hud{padding:0 5cqw;flex:none;min-height:0}
+.wealth #play .nav{margin:0 0 .7cqh;font-size:9px;min-height:0;line-height:1.5}
+.wealth .play-header{display:flex;align-items:center;justify-content:space-between;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;min-height:0}
+.wealth .age-line{font-size:13px;line-height:1.1}
+.wealth .age-line strong{font-size:clamp(23px,6.9cqw,30px);line-height:1.1;letter-spacing:.04em}
+.wealth .scene{font-size:11px;line-height:1.4;margin:4px 0 0}
+.wealth .rail{height:6px;margin:1.4cqh 0 0;flex:none}
+.wealth #rush{position:static;width:86px;height:54px;margin:0;padding:0;border:0;background:none;box-shadow:none;flex:none}
+.wealth #rush .rush-badge-logo{width:86px;height:58px;margin:-2px 0;object-fit:contain}
+.wealth .cabinet{position:relative;flex:1;display:flex;flex-direction:column;min-height:0;margin:0 4cqw;padding:1.3cqh 2.6cqw 1.6cqh;border-radius:8px;border:0;background:linear-gradient(160deg,#21142bed,#090d1aef);box-shadow:0 12px 30px #0006;overflow:visible}
+.wealth .cabinet::before{display:none}
+.wealth .cabinet::after{position:absolute;inset:0;z-index:4;pointer-events:none;content:'';background:none;border:10px solid transparent;border-image:url('/assets/love/japan-slim-frame.png') 65 stretch;box-shadow:none;border-radius:0;opacity:1}
+.wealth .cabinet .marquee{height:2.8cqh;flex:none;margin:0 0 1cqh;padding:0 2px;line-height:1.2;font-size:9px;gap:8px}
+.wealth .marquee b{font-size:11px}
+.wealth .reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:1.2cqh 2cqw;flex:1;min-height:0;container-type:normal}
+.wealth .reference-reel{gap:.6cqh;min-height:0;min-width:0;border-width:1px;border-radius:6px;padding:0;overflow:hidden}
+.wealth .reference-reel .rhead{height:clamp(22px,3.3cqh,28px);min-height:0;flex:none;padding:0 3px;gap:4px;align-items:baseline}
+.wealth .reference-reel .rname{font-size:12px;line-height:1.2;letter-spacing:0}
+.wealth .reference-reel .grade{display:inline;font-size:10px}
+.wealth .reference-reel .value{font-size:clamp(16px,4.6cqw,19px);line-height:1}
+.wealth .reference-reel .win{height:auto;min-height:0;flex:1;border-radius:5px}
+.wealth .reference-reel .cell{font-size:clamp(40px,15cqw,60px)}
+.wealth .reference-reel .gauge{height:3px;flex:none}
+.wealth .slot-console.metrics{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;flex:none;min-height:0;padding:0 5cqw;margin:0;border:0;border-radius:0;background:none;box-shadow:none}
+.wealth .metric{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.wealth .metric small{max-width:none;font-size:10px;line-height:1.2;letter-spacing:.08em}
+.wealth .metric small br{display:none}
+.wealth .metric strong{font-size:clamp(46px,15.5cqw,64px);line-height:.86;letter-spacing:0}
+.wealth .relationship{font-size:10px;line-height:1.5;border:0;padding:0;text-align:right}
+.wealth .relationship small{font-size:10px;letter-spacing:.15em;margin-bottom:5px}
+.wealth .spin-dock{position:static;transform:none;inset:auto;width:auto;padding:0;background:none;pointer-events:auto;z-index:auto}
+.wealth #spin{display:flex;width:clamp(104px,31cqw,132px);height:auto;aspect-ratio:1;min-height:0;margin:0;padding:0;border:3px solid #ffe5a5;box-shadow:0 0 0 2px #7e2a32,0 0 0 4px #efd69a,0 5px 0 4px #290913,inset 0 3px 4px #ffffffa3,inset 0 -8px 8px #4d0712,0 12px 20px #0007}
+.wealth #spin b{font-size:clamp(27px,8cqw,34px);line-height:1.3}
+.wealth #spin small{font-size:8px;max-width:90px;line-height:1.4;margin-top:3px}
+.wealth .helper,.wealth .play-disclaimer{display:none}
+.wealth .demo{position:absolute;z-index:18;bottom:4px;left:4px;right:4px;padding:3px;background:#100a22ed;border:1px solid #ac8c51;gap:4px;flex-wrap:wrap}
+.wealth .demo button{min-height:24px;padding:3px 5px;font-size:9px}
+.wealth .toast{top:12px;bottom:auto;max-width:90vw;pointer-events:none}
+.wealth #play:has(#ladderPanel:not([hidden])) .cabinet{display:none}
+.wealth #play:has(#ladderPanel:not([hidden])) .slot-console{grid-template-columns:1fr 1fr}
+.wealth .ladder-panel{flex:1;min-height:0;overflow-y:auto;margin:0 5cqw}
+.wealth #finishButton{margin:0 5cqw;flex:none;min-height:52px}
+.wealth .anime-cutin{width:min(100vw,430px)}
+.wealth #rushArrival{width:min(100vw,430px);height:min(100dvh,932px);margin:auto}
+.wealth .showcase-panel{position:absolute;z-index:20;inset:0;max-height:100%;margin:0;overflow-y:auto;border-radius:0;background:linear-gradient(#24142bf5,#100b20f8)}
+.wealth .phone:has(#result:not([hidden])) .showcase-panel{inset:0 0 auto;max-height:175px}
+.wealth .phone:has(.showcase-panel) #result{padding-top:195px}
+@media(max-height:650px){.wealth #play{gap:1.3cqh}.wealth .scene{font-size:10px}.wealth .slot-hud .nav{font-size:8px}.wealth .reference-reel .rname{font-size:11px}.wealth .reference-reel .grade{display:none}.wealth #spin small{font-size:7px}}
+@media(prefers-reduced-motion:reduce){.wealth .screen{animation:none}}
+
+/* Remove the persistent arrival badge; keep the full-screen arrival animation. */
+.wealth #rush{display:none!important}
+.wealth .reference-rail{--t2:#39aaff;--t3:#2fdc80;--t4:#ff3b52;--dim:#56658a;--goldgrad:linear-gradient(180deg,#fff7c9 0%,#ffe066 30%,#ffa20d 58%,#ffe98a 82%,#fff7c9 100%);--rainbow:linear-gradient(100deg,#ff3d6e,#ff9a3d,#ffe14a,#3dff9a,#3dc8ff,#9a6bff,#ff3d6e,#ff9a3d,#ffe14a);display:flex;margin-top:1.4cqh;align-items:flex-start;gap:0;height:auto;min-height:25px}
+.wealth .reference-rail .grp{display:flex;flex-direction:column;gap:5px;min-width:0}
+.wealth .reference-rail .grp+.grp{margin-left:8px}
+.wealth .reference-rail .lamps{display:flex;gap:3px}
+.wealth .reference-rail .lamp{flex:1;height:6px;padding:0;border:0;margin:0;animation:none;border-radius:1px;background:#18233c;position:relative;transition:background .3s}
+.wealth .reference-rail .lamp.now{background:#fff;box-shadow:0 0 8px rgba(255,255,255,.9);animation:refLampNow 1s ease-in-out infinite;will-change:opacity}
+.wealth .reference-rail .lamp[data-t='0'],.wealth .reference-rail .lamp[data-t='1']{background:#8d9bb8}
+.wealth .reference-rail .lamp[data-t='2']{background:var(--t2)}
+.wealth .reference-rail .lamp[data-t='3']{background:var(--t3)}
+.wealth .reference-rail .lamp[data-t='4']{background:var(--t4);box-shadow:0 0 8px rgba(255,59,82,.8)}
+.wealth .reference-rail .lamp[data-t='5']{background:var(--goldgrad);box-shadow:0 0 10px rgba(255,201,60,.9)}
+.wealth .reference-rail .lamp[data-t='6']{background:transparent;box-shadow:0 0 10px #fff}
+.wealth .reference-rail .lamp>i{display:none;position:absolute;overflow:hidden;height:auto;flex:none;background:none}
+.wealth .reference-rail .lamp>.lf{inset:0;border-radius:1px}
+.wealth .reference-rail .lamp>.lr{left:0;right:0;top:-4px;height:1.5px}
+.wealth .reference-rail .lamp[data-t='6']>.lf,.wealth .reference-rail .lamp.rush>.lr{display:block}
+.wealth .reference-rail .lamp>i::before{content:'';position:absolute;top:0;bottom:0;left:0;width:400%;background:var(--rainbow);background-size:75% 100%;animation:refFlowT .8s linear infinite}
+.wealth .reference-rail .glabel{font-size:11px;font-weight:700;color:var(--dim);letter-spacing:.14em}
+@keyframes refLampNow{50%{opacity:.4}}
+
+.wealth #start,.wealth #result{padding-top:max(20px,env(safe-area-inset-top),var(--mock-safe-top,0px));padding-bottom:max(25px,env(safe-area-inset-bottom),var(--mock-safe-bottom,0px))}
+.wealth .showcase-panel{padding-top:calc(25px + max(env(safe-area-inset-top),var(--mock-safe-top,0px)))}
+
+.wealth .age-line strong{font-size:clamp(42px,12.8cqw,56px);line-height:1;letter-spacing:.015em}
+.wealth .age-line{font-size:16px}
+.wealth .player-name{font-size:10px;color:#e8d1b1;align-self:flex-start;margin-top:7px;text-align:right}
+.wealth #play{background:linear-gradient(#10091b26,#10091b66),url('/assets/love/japan-phone-stage.png') center/100% 100% no-repeat}
+.wealth #start{background:linear-gradient(#110a2220,#11091c66 50%,#0e081bdd),url('/assets/love/japan-phone-stage.png') center/100% 100% no-repeat}
+
+/* Plain life-stage labels and a little more breathing room above the age. */
+.wealth .play-header{padding-top:12px}
+.wealth .reference-rail,.wealth .reference-rail .grp,.wealth .reference-rail .glabel{border:0;outline:0;background:none;box-shadow:none;border-radius:0}
+.wealth .reference-rail .glabel{padding:0;outline:none}
+/* The two alternatives sit next to each other, including after selection. */
+.wealth #eventDialog{width:min(calc(100vw - 24px),406px);padding:24px 18px;max-height:calc(100dvh - 40px);overflow-y:auto}
+.wealth #eventChoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:12px}
+.wealth #eventChoices .choice{display:flex;flex-direction:column;align-items:stretch;min-width:0;width:100%;margin:0;padding:0;text-align:left}
+.wealth #eventChoices .choice-media,.wealth #eventChoices .choice:disabled:not(.selected) .choice-media{height:170px;flex:none}
+.wealth #eventChoices .choice-photo,.wealth #eventChoices .choice:disabled:not(.selected) .choice-photo{height:auto}
+.wealth #eventChoices .choice-body{display:flex;flex:1;flex-direction:column;padding:12px 9px}
+.wealth #eventChoices .choice-body b{font-size:18px;line-height:1.5;overflow-wrap:anywhere}
+.wealth #eventChoices .choice-body small{font-size:11px;line-height:1.6;margin:7px 0 12px}
+.wealth #eventChoices .choice-hint{font-size:11px;line-height:1.5;margin-top:auto}
+.wealth #eventDialog[data-scene='invitation']{padding:25px 16px}
+@media(max-height:700px){.wealth #eventChoices .choice-media,.wealth #eventChoices .choice:disabled:not(.selected) .choice-media{height:135px}.wealth #eventChoices .choice-body{padding:10px 8px}.wealth #eventChoices .choice-body b{font-size:17px}}

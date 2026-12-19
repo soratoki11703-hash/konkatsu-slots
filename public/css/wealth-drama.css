@@ -1,0 +1,5 @@
+body.wealth:not(.childhood) #eventDialog[data-scene='drama']{background:radial-gradient(ellipse at 50% 0,#721a3a66,transparent 60%),#171323;border:2px solid #f098b4;box-shadow:0 0 0 4px #37172c,0 0 36px #da296d55}
+body.wealth:not(.childhood) #eventDialog[data-scene='drama'] h2{color:#ffe8cd;text-shadow:0 2px 0 #6d1945;font-weight:900}
+body.wealth:not(.childhood) #eventDialog[data-scene='drama'] #eventText{font:700 12px/1.8 var(--sans)}
+body.wealth:not(.childhood) #eventDialog[data-scene='drama'] .drama-photo{position:static!important;transform:none!important;inset:auto!important;width:100%!important;height:100%!important;object-fit:contain;background:#0c0918}
+body.wealth:not(.childhood) #eventDialog[data-scene='drama'] #eventResult:not([hidden]){display:block!important;padding:12px;border:1px solid #ffc9a966;border-radius:8px;background:#100a1c;color:#ffedda;font:800 12px/1.8 var(--sans);margin:12px 0}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><base href="/"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#121522"><meta name="description" content="幼馴染と出会った春から74年。ふたりの結末は？"><title>人生スロット</title><link rel="stylesheet" href="/css/love.css?v=20261206-7"><link rel="stylesheet" href="/css/cutin.css?v=20261206-11"><link rel="stylesheet" href="/css/pachi.css?v=20261206-7"><link rel="stylesheet" href="/css/pachi-party.css?v=20261206-24"><link rel="preload" href="/assets/love/first-journey/moteki-logo.png" as="image">
+<link rel="stylesheet" href="/css/pachi-surround.css?v=20261206-24">
+<link rel="stylesheet" href="/css/pachi-stage.css?v=20261206-24">
+<link rel="stylesheet" href="/css/pachi-entry.css?v=choice-1">
+<link rel="preload" href="/assets/love/first-journey/first-title.png" as="image">
+<link rel="stylesheet" href="/css/pachi-anime.css?v=20261206-13">
+<link rel="stylesheet" href="/css/pachi-mobile.css?v=20261206-18">
+<link rel="stylesheet" href="/css/reference-reels.css?v=20261206-18">
+<link rel="stylesheet" href="/css/pachi-handset.css?v=20261206-22">
+<link rel="stylesheet" href="/css/pachi-impact.css?v=20261206-21">
+<link rel="stylesheet" href="/css/pachi-button.css?v=20261206-30">
+<link rel="preload" href="/assets/love/first-journey/romance-button.png" as="image">
+<link rel="stylesheet" href="/css/wealth-outcomes.css?v=20261206-28">
+<link rel="stylesheet" href="/css/effect-fit.css?v=anime-1">
+<link rel="stylesheet" href="/css/first-journey.css?v=20261206-32">
+<link rel="stylesheet" href="/css/press-feedback.css?v=20261206-34">
+<link rel="stylesheet" href="/css/rush-mode.css?v=20261206-35">
+<link rel="stylesheet" href="/css/copy-layout.css?v=20261206-36">
+<link rel="stylesheet" href="/css/story-stage.css?v=anime-1">
+<link rel="stylesheet" href="/css/story-report.css?v=anime-1">
+</head>
+<body data-game="first" class="wealth childhood"><main class="phone" id="phone">
+<section class="screen" id="start"><div class="hero"><h1 id="title"></h1><p class="subtitle" id="subtitle"></p><p class="intro" id="intro"></p><div class="preview" id="preview" aria-label="6つのスロット"></div></div>
+<form id="entry" class="entry"><fieldset class="gender-picker"><legend>主人公を選ぶ</legend><div><label><input type="radio" name="protagonist" value="male" checked><span>男性</span></label><label><input type="radio" name="protagonist" value="female"><span>女性</span></label></div></fieldset><fieldset class="region-picker"><legend>どこで育つ？</legend><div><label><input type="radio" name="hometown" value="city" checked><img src="/assets/love/first-journey/city-stage.png" alt="桜並木と街の明かり"><span><b>都会</b><small>桜並木の街で出会う</small></span></label><label><input type="radio" name="hometown" value="country"><img src="/assets/love/first-journey/country-stage.png" alt="田んぼ道と山並み"><span><b>田舎</b><small>ふるさとの道で出会う</small></span></label></div></fieldset><label class="field"><span>あなたの名前 <small>空欄でも遊べます</small></span><input id="name" maxlength="12" autocomplete="off" placeholder="名前を入力"></label><label class="field" id="partnerField"><span>小学校で出会った幼馴染の名前 <small>任意</small></span><input id="partner" maxlength="12" autocomplete="off" placeholder="あの子の名前"></label><button class="primary" id="startButton" type="submit"><b>人生をはじめる</b><small id="lifeCount"></small></button></form><p class="goal" id="goal"></p><footer class="start-footer"><button class="text-button" id="about">遊び方と確率について</button><a href="/first-love/?showcase">金・虹・モテ期の演出を見る ↗</a></footer><p class="disclaimer">ゲーム内の架空確率です。実際の結婚・離婚の確率を示すものではありません。</p></section>
+<section class="screen" id="play" hidden>
+<header class="slot-hud"><div class="play-header"><div><div class="age-line"><strong id="age">6</strong>歳</div><p class="scene" id="scene"></p></div><span class="player-name" id="player"></span><div class="rush" id="rush" hidden></div></div><div class="rail" id="rail" aria-label="人生の進み具合"></div></header>
+<div class="cabinet"><div class="marquee"><span>6つの力が、未来を変える。</span><b id="progress"></b></div><div class="reels" id="reels" aria-label="6つのスロット、3列2段"></div></div>
+<footer class="slot-console metrics"><div class="metric"><small id="metricLabel"></small><strong id="metric"></strong></div><div class="spin-dock"><button class="primary spin-button" id="spin" aria-busy="false"><img class="spin-medallion" src="/assets/love/first-journey/romance-button.png" alt="" aria-hidden="true"><span class="spin-copy"><b id="spinLabel">回す</b><small>ご縁を結ぶ</small></span></button></div><div class="slot-tools"><button type="button" data-insight="ranking">ランキング</button><button type="button" data-insight="odds">確率</button><span id="relationship" hidden></span></div></footer>
+<p class="story" id="story" role="status" aria-live="polite"></p><dialog closedby="none" class="ladder-panel fate-reveal" id="ladderPanel" aria-labelledby="fateHeading" hidden><h2 id="fateHeading" tabindex="-1" autofocus>運命の結末</h2><div id="ladder"></div></dialog><div class="demo" id="demo" hidden><button data-force="5">金</button><button data-force="6">虹</button><button data-force="freeze">フリーズ</button></div><p class="disclaimer play-disclaimer">確率・年収・資産はゲーム上の設定です。</p>
+</section>
+<section class="screen story-report" id="result" hidden><div class="res-scroll">
+  <div class="report-wrap">
+    <article id="resultCard" aria-labelledby="resultTitle">
+      <header class="report-header"><span id="resultKicker"></span><span id="resultCount"></span></header>
+      <div class="report-intro">
+        <div class="report-art"><img id="endingImage" alt="" decoding="async" width="200" height="200"></div>
+        <div>
+          <p class="report-label"><span id="resultAge"></span><span id="resultRarity"></span></p>
+          <h2 id="resultTitle" tabindex="-1"></h2>
+          <p id="resultName"></p>
+        </div>
+      </div>
+      <div class="report-story">
+        <p id="resultPrelude"></p>
+        <p id="resultScene"></p>
+        <p id="resultClosing"></p>
+      </div>
+      <dl class="report-numbers">
+        <div><dt id="resultMetricLabel"></dt><dd><b id="resultMetric"></b></dd></div>
+        <div><dt>いちばんの魅力</dt><dd><span id="resultBest"></span><b id="resultBestValue"></b></dd></div>
+        <div><dt>金・虹の当たり</dt><dd><b id="resultShare"></b> 回</dd></div>
+      </dl>
+      <details class="report-breakdown">
+        <summary>6つの力を見る</summary>
+        <div class="report-abilities"><svg id="resultRadar" viewBox="0 0 200 200" role="img"></svg><div id="resultStats"></div></div>
+      </details>
+    </article>
+  </div>
+</div></section>
+<dialog closedby="none" id="eventDialog" aria-labelledby="eventTitle" aria-describedby="eventText">
+  <div class="event-meta"><span id="eventAge"></span><span id="eventProgress"></span></div>
+  <h2 id="eventTitle" tabindex="-1" autofocus></h2>
+  <p id="eventText"></p>
+  <div id="eventChoices"></div>
+  <p class="event-result" id="eventResult" role="status" hidden></p>
+  <button type="button" class="primary" id="eventNext" hidden disabled>次の時間へ</button>
+</dialog>
+<dialog id="aboutDialog" aria-labelledby="aboutTitle"><span class="eyebrow">HOW TO PLAY</span><h2 id="aboutTitle">人生は、小さな選択から。</h2><p id="aboutText"></p><p>6つの要素は3列×2段。スロットの色は灰・白・青・緑・赤・金・虹の順に、大きな成長になります。能力値は最大100です。ときどきRUSHやフリーズが発生します。</p><p>このゲームの確率は演出とゲームバランスのために設定した架空の数値で、実測データではありません。名前はこの端末にだけ保存されます。途中の人生は保存されません。</p><button class="primary" id="closeAbout">閉じる</button></dialog><div class="toast" id="toast" role="status" aria-live="polite"></div><canvas id="fx" aria-hidden="true"></canvas></main><script type="module" src="/js/love/story-edition.js?v=line-green-1"></script><script type="module" src="/js/love/press-feedback.js?v=20261206-34"></script></body></html>

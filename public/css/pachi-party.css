@@ -1,0 +1,104 @@
+/* Color-coded chrome, luminous lamps and prismatic lettering. No audio. */
+.wealth .phone{border-color:#e7d6ff;box-shadow:0 0 0 2px #432665,0 0 0 5px #f1cd75,0 0 0 8px #153954,0 0 28px #9b52ff33,0 16px 60px #0009;background:radial-gradient(ellipse at 0 12%,#6e256a38,transparent 45%),radial-gradient(ellipse at 100% 25%,#126ca339,transparent 48%),linear-gradient(150deg,#24243c,#0c1224 75%)}
+.wealth .cabinet{position:relative;isolation:isolate;border:5px solid transparent;background:linear-gradient(145deg,#34304d,#0e152b 43%,#251a3b) padding-box,conic-gradient(from 30deg,#ffeaa2,#f982bf,#9da1ff,#66edff,#93ffd9,#ffda78,#f982bf,#ffeaa2) border-box;box-shadow:0 0 0 2px #5e3a17,0 0 0 5px #fff4b866,0 0 0 8px #161122,0 0 20px #8d63f044,0 16px 35px #0009,inset 0 0 0 3px #0009;padding:14px}
+.wealth .cabinet::before{content:'';position:absolute;z-index:3;inset:1px;border-radius:10px;pointer-events:none;background:radial-gradient(circle,#fff9df 0 1.5px,#ffcc8066 2px,transparent 3.5px) left 8px top 1px/18px 7px repeat-x,radial-gradient(circle,#d9faff 0 1.5px,#63d6ff66 2px,transparent 3.5px) left 8px bottom 1px/18px 7px repeat-x,radial-gradient(circle,#f5d5ff 0 1.5px,#bd6fff66 2px,transparent 3.5px) left 1px top 8px/7px 18px repeat-y,radial-gradient(circle,#e0fff2 0 1.5px,#5de0b966 2px,transparent 3.5px) right 1px top 8px/7px 18px repeat-y}
+.wealth .cabinet::after{content:'';position:absolute;pointer-events:none;inset:7px;border-radius:8px;box-shadow:inset 0 1px 0 #ffffff3d,inset 0 -2px 0 #7e57ae55}
+.wealth .reels{gap:11px}
+.wealth .reel,.wealth .mini-reel{--lamp:#ff7db5;--lamp-dim:#77304c}
+.wealth .reel:nth-child(2),.wealth .mini-reel:nth-child(2){--lamp:#72caff;--lamp-dim:#254d86}
+.wealth .reel:nth-child(3),.wealth .mini-reel:nth-child(3){--lamp:#c6a0ff;--lamp-dim:#57377f}
+.wealth .reel:nth-child(4),.wealth .mini-reel:nth-child(4){--lamp:#6fe4bc;--lamp-dim:#226957}
+.wealth .reel:nth-child(5),.wealth .mini-reel:nth-child(5){--lamp:#ffd273;--lamp-dim:#896426}
+.wealth .reel:nth-child(6),.wealth .mini-reel:nth-child(6){--lamp:#ff8e8c;--lamp-dim:#893b4b}
+.wealth .reel{border:3px solid transparent;border-radius:10px;background:radial-gradient(ellipse at 50% 25%,#33415a,#0a1024 85%) padding-box,linear-gradient(145deg,#fff7e6,var(--lamp) 20%,var(--lamp-dim) 47%,#101326 51%,var(--lamp) 82%,#fff6d4) border-box;box-shadow:0 0 0 1px #050a16,0 0 11px color-mix(in srgb,var(--lamp) 26%,transparent),inset 0 0 0 1px #ffffff21}
+.wealth .reel::before{content:'';position:absolute;inset:0;border-radius:8px;pointer-events:none;background:linear-gradient(135deg,#ffffff17,transparent 36%,transparent 68%,color-mix(in srgb,var(--lamp) 12%,transparent));box-shadow:inset 0 1px 1px #ffffff55,inset 0 -2px 2px #0008}
+.wealth .reel header,.wealth .reel footer,.wealth .reel .window{position:relative;z-index:1}
+.wealth .reel header>span{color:#fff8ee;text-shadow:2px 2px 0 #101329,0 0 12px color-mix(in srgb,var(--lamp) 80%,transparent)}
+.wealth .reel .grade{color:var(--lamp)}
+.wealth .reel .gauge i{background:linear-gradient(90deg,var(--lamp-dim),var(--lamp),#fff3bd)}
+.wealth .reel .value{color:var(--lamp);text-shadow:0 0 12px color-mix(in srgb,var(--lamp) 45%,transparent)}
+.wealth .reel[data-tier='4']{box-shadow:0 0 0 1px #fff6de,0 0 18px #ff657c77,inset 0 0 25px #e435591f}
+.wealth .reel[data-tier='5']{border-color:#fff2ae;background:radial-gradient(ellipse at 50% 28%,#58432a,#171426 85%);box-shadow:0 0 0 2px #e3a139,0 0 24px #ffcd5888,inset 0 0 0 2px #9b6519,inset 0 0 25px #ffcf4226}
+.wealth .reel[data-tier='6']{background:linear-gradient(#1d1c3f,#11172c) padding-box,conic-gradient(#ff7cb1,#ffdc73,#8affdd,#78d7ff,#c799ff,#ff7cb1) border-box;box-shadow:0 0 0 1px #fff4fa,0 0 25px #b57bff88,inset 0 0 20px #9274e32a}
+.wealth .reel[data-tier='6']::before{background:linear-gradient(120deg,#fa6eae20,#ffda5c17,#72ffcf17,#67d3ff20,#b688ff24);background-size:200% 100%;animation:prismFlow 3.4s ease-in-out infinite alternate}
+.wealth .mini-reel{background:linear-gradient(#2d2e48,#14192c) padding-box,linear-gradient(145deg,#fff2d9,var(--lamp),var(--lamp-dim),#f8d79c) border-box;border:3px solid transparent;box-shadow:0 0 0 1px #0e1022,0 0 13px color-mix(in srgb,var(--lamp) 22%,transparent)}
+.wealth .mini-reel b{color:var(--lamp);text-shadow:2px 2px #180d20,0 0 13px color-mix(in srgb,var(--lamp) 50%,transparent)}
+.wealth #spin{box-shadow:0 0 0 3px #7d3a29,0 0 0 6px #fff0c4,0 0 0 9px #8adaff,0 0 0 12px #60377d,0 7px 0 12px #0c1021,inset 0 3px 4px #ffffffa3,inset 0 -8px 8px #4d0712,0 0 29px #ff618338}
+.wealth #spin:active{box-shadow:0 0 0 3px #7d3a29,0 0 0 6px #fff0c4,0 0 0 9px #8adaff,0 0 0 12px #60377d,0 4px 0 12px #0c1021,inset 0 1px 6px #ffffff55,inset 0 -5px 8px #4d0712}
+.wealth .marquee{color:#ffedb4;text-shadow:0 0 12px #ffb96d66}.wealth .rail i.passed{background:linear-gradient(90deg,#ff96c4,#ffdc84,#9ddfff);box-shadow:0 0 6px #b58fff66}
+.wealth .result-card[data-won='true']{background:linear-gradient(145deg,#292340,#0d1426) padding-box,conic-gradient(#ffd780,#ff8fc3,#a19aff,#88eaff,#91e7bc,#ffd780) border-box;border:4px solid transparent;box-shadow:0 0 0 2px #f4e3c3,0 0 0 6px #382147,0 0 28px #c591ff55}
+.wealth #eventDialog:not([data-scene='invitation']) .choice--photo:first-child{border-color:#ec91bb;box-shadow:0 0 0 2px #43152e,0 0 13px #ee80b91c}
+.wealth #eventDialog:not([data-scene='invitation']) .choice--photo:nth-child(2){border-color:#8ecbff;box-shadow:0 0 0 2px #173857,0 0 13px #77c3ff1c}
+/* Persistent jackpot emblem. */
+.wealth #rush{position:relative;margin:0 -3px 23px;padding:13px 8px 11px;min-height:0;border:3px solid transparent;border-radius:11px;background:linear-gradient(110deg,#321f4a,#132844,#3a1d3c) padding-box,linear-gradient(115deg,#ffe99b,#ff9eca,#af9aff,#7ee5ff,#ffe99b) border-box;box-shadow:0 0 0 2px #23102c,0 0 0 4px #fff5c555,0 0 23px #b26dff4d;animation:none;line-height:1;text-align:center}
+.wealth #rush .rush-type{font-size:clamp(29px,8.7vw,42px);transform:rotate(-3deg)}
+.wealth #rush small{display:block;font:900 11px/1.5 var(--sans);letter-spacing:.12em;color:#fff2cc;text-shadow:2px 2px #25132e;margin-top:9px}
+
+.rush-active .cabinet{box-shadow:0 0 0 2px #9b75c6,0 0 0 5px #fff5bf88,0 0 0 8px #271138,0 0 35px #c188ff88,0 0 60px #66dfff22,inset 0 0 0 3px #0009}
+.rush-active .cabinet::before{animation:lampParade 2.4s linear infinite}
+.rush-active .reel{box-shadow:0 0 0 1px #faf0e8aa,0 0 19px color-mix(in srgb,var(--lamp) 45%,transparent),inset 0 0 0 1px #ffffff21}
+/* Full-screen jackpot arrival. The cut-ins retain their narrow bands. */
+.rush-badge-logo{display:block;width:220px;height:150px;object-fit:contain;margin:-15px auto -10px;filter:drop-shadow(0 3px 6px #0009)}
+.rush-arrival{position:fixed;inset:0;width:100vw;height:100svh;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;overflow:hidden;background:#16081e;color:#fff;box-shadow:none;isolation:isolate}
+.rush-arrival::backdrop{background:#16081e}
+.rush-arrival-stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(ellipse at 50% 44%,#fff3b5 0%,#e7a244bb 14%,#7c215ebf 38%,#1c1139 72%);box-shadow:inset 0 0 100px #fca24e99}
+.rush-spectrum{position:absolute;inset:-50%;background:conic-gradient(from 30deg,#ff267e88,#ffa80099,#fff07288,#00edc088,#329bff99,#c352ff99,#ff267e88);filter:blur(25px);mix-blend-mode:screen;opacity:.7}
+.rush-burst{position:absolute;inset:-100%;background:repeating-conic-gradient(from 12deg,#fff9cd88 0deg 3deg,transparent 3deg 15deg,#ffc24c66 15deg 19deg,transparent 19deg 30deg);mask-image:radial-gradient(circle,transparent 2%,#000 16%,#000 55%,transparent 70%)}
+.rush-orbit{position:absolute;left:50%;top:46%;width:min(112vw,90svh);aspect-ratio:1;border:9px double #ffde83;border-radius:50%;box-shadow:0 0 8px #fff9cb,inset 0 0 20px #ffd561,0 0 45px #fca647;transform:translate(-50%,-50%) rotate(-22deg) scaleY(.86)}
+.orbit-two{width:min(135vw,110svh);border:3px solid #fff1a788;transform:translate(-50%,-50%) rotate(24deg) scaleY(.86)}
+.rush-arrival-copy{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:3;padding:24px 12px 70px}
+.rush-arrival-logo{display:block;width:min(94vw,73svh,700px);height:auto;max-height:74svh;object-fit:contain;filter:drop-shadow(0 14px 8px #150515bb) drop-shadow(0 0 24px #ffd06288)}
+.rush-arrival-copy p{font:900 clamp(17px,4.5vw,25px)/1.5 var(--sans);color:#fff7dd;letter-spacing:.15em;text-shadow:2px 3px #46172e,0 0 12px #f99430;margin:0 0 8px}
+.rush-arrival-copy>b{font:900 clamp(12px,3.2vw,16px)/1.5 var(--sans);letter-spacing:.15em;color:#ffe599;text-shadow:2px 2px #301747}
+.rush-stars,.rush-confetti{position:absolute;inset:0;pointer-events:none;z-index:4;overflow:hidden}
+.rush-stars i{position:absolute;left:var(--x);top:var(--y);font-style:normal;color:#fff7c5;font-size:clamp(15px,4vw,35px);text-shadow:0 0 12px #fff2bc;opacity:.8}
+.rush-confetti i{position:absolute;left:var(--x);top:-8%;width:9px;height:19px;background:hsl(var(--h) 100% 73%);box-shadow:0 0 5px #fff8;transform:rotate(25deg)}
+.rush-flash{position:absolute;inset:0;z-index:5;background:#fff4c7;opacity:0;pointer-events:none}
+.rush-arrival-close{position:absolute;z-index:6;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translateX(-50%);min-width:160px;padding:11px 18px;border:2px solid #ffe1a2aa;border-radius:30px;background:#271125de;color:#fff6da;font:900 12px var(--sans);white-space:nowrap}
+.rush-arrival.is-playing .rush-arrival-stage{animation:jackpotStage 2.6s ease-out both}
+.rush-arrival.is-playing .rush-arrival-logo{animation:jackpotLogo 2.6s cubic-bezier(.16,.8,.2,1) both}
+.rush-arrival.is-playing .rush-spectrum{animation:jackpotSpectrum 6s linear both}
+.rush-arrival.is-playing .rush-burst{animation:rushRays 8s linear both}
+.rush-arrival.is-playing .rush-stars i{animation:jackpotSpark 1.5s calc(var(--n)*-.13s) ease-in-out infinite alternate}
+.rush-arrival.is-playing .rush-confetti i{animation:jackpotConfetti 3.6s calc(var(--n)*-.09s) linear infinite}
+.rush-arrival.is-playing .rush-flash{animation:jackpotFlash .65s ease-out both}
+@keyframes jackpotStage{0%{opacity:0}8%,90%{opacity:1}100%{opacity:0}}
+@keyframes jackpotLogo{0%{opacity:0;transform:scale(2.3) rotate(-12deg)}13%{opacity:1;transform:scale(.94) rotate(-4deg)}21%{transform:scale(1.04) rotate(1deg)}30%,85%{opacity:1;transform:scale(1) rotate(0)}100%{opacity:0;transform:scale(1.08)}}
+@keyframes jackpotSpectrum{to{transform:rotate(80deg)}}
+@keyframes jackpotSpark{from{opacity:.25;transform:scale(.5) rotate(-15deg)}to{opacity:1;transform:scale(1.2) rotate(30deg)}}
+@keyframes jackpotConfetti{to{transform:translate(calc(var(--drift)*90px),112svh) rotate(620deg)}}
+@keyframes jackpotFlash{0%{opacity:.8}100%{opacity:0}}
+.showcase-buttons button[data-show='rush']{grid-column:1/-1;background:linear-gradient(120deg,#7e337466,#314c9e66,#286c6766);border-color:#d4acff;color:#fff2d1;font-size:14px}
+@keyframes prismFlow{from{background-position:0 50%}to{background-position:100% 50%}}
+@keyframes lampParade{to{background-position:left 44px top 1px,left -28px bottom 1px,left 1px top 44px,right 1px top -28px}}
+@keyframes rushBurstIn{0%{opacity:0;transform:translateX(95%) skewY(-5deg) scale(.92)}15%{opacity:1;transform:translateX(0) skewY(-5deg) scale(1.04)}24%{transform:translateX(0) skewY(-5deg) scale(1)}84%{opacity:1;transform:translateX(-1%) skewY(-5deg)}100%{opacity:0;transform:translateX(-125%) skewY(-5deg)}}
+@keyframes rushImpact{from{opacity:0;transform:rotate(-5deg) scale(1.55)}to{opacity:1;transform:rotate(-5deg) scale(1)}}
+@keyframes rushRays{to{transform:rotate(40deg)}}
+@keyframes rushStar{0%{opacity:0;transform:translateY(0) scale(.4)}30%{opacity:1}100%{opacity:0;transform:translateY(-270px) scale(1.3)}}
+@media(max-width:360px){.wealth .reel .grade{display:none}.wealth .reels{gap:8px}.wealth #rush .rush-type{font-size:27px}.rush-arrival .rush-type-main{font-size:49px}.rush-arrival .rush-type-impact{font-size:60px}}
+@media(prefers-reduced-motion:reduce){.rush-arrival *,.rush-arrival *::after,.wealth .cabinet::before,.wealth .reel::before,.rush-type-face{animation:none!important}.rush-arrival-stage{opacity:1!important;transform:none!important}.rush-stars{display:none}}
+.rush-arrival.is-reduced *{animation:none!important}
+/* Each ending gets a different photographic scene on its result card. */
+.wealth .ending-visual{position:relative;margin:20px -22px 20px;overflow:hidden;border-block:3px solid #edcd80;background:#0b1426;box-shadow:0 0 0 1px #6f5b8a}
+.wealth .ending-visual img{display:block;width:100%;height:240px;object-fit:cover;object-position:50% 33%}
+.wealth .ending-visual::after{content:'';position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 32px #100e2938;background:linear-gradient(transparent 70%,#0c1025a6)}
+.wealth .ending-visual figcaption{position:absolute;z-index:1;bottom:10px;left:14px;right:14px;text-align:left;font:900 13px var(--sans);color:#fff2cb;text-shadow:2px 2px #1d1230}
+.wealth #resultCard>.seal{display:none}
+.wealth .result-title{margin-top:10px}
+.ending-picker{display:block;margin-top:17px;padding-top:13px;border-top:1px solid #d0b08055;text-align:left}
+.ending-picker>span{display:block;font-size:12px;color:#ffe2a5;font-weight:900;margin-bottom:7px}
+.ending-picker select{display:block;width:100%;min-height:43px;padding:8px 10px;border:2px solid #a98ee0;border-radius:7px;background:#191b32;color:#fff4e8;font:700 12px var(--sans)}
+@media(max-width:380px){.wealth .ending-visual img{height:210px}}
+
+@media(prefers-reduced-motion:reduce){.rush-arrival-stage{transform:none!important}.rush-confetti,.rush-flash{display:none}.rush-arrival-logo{opacity:1!important;transform:none!important}}
+.rush-arrival.is-reduced .rush-arrival-stage{opacity:1;transform:none!important}.rush-arrival.is-reduced .rush-confetti,.rush-arrival.is-reduced .rush-flash{display:none}
+
+/* Romantic rainbow jackpot: hearts float throughout the entire viewport. */
+.rush-arrival-stage{background:radial-gradient(ellipse at 50% 44%,#ffe5fa 0%,#d477c6a8 16%,#70277bbf 42%,#1c1139 75%);box-shadow:inset 0 0 100px #f583c599}
+.rush-orbit{border-color:#ffe3fa;box-shadow:0 0 8px #fff9cb,inset 0 0 20px #fa9cdc,0 0 45px #ef6cbd}
+.rush-hearts{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
+.rush-hearts i{position:absolute;left:var(--x);top:105%;font-size:var(--size);font-style:normal;color:#ff91d2;text-shadow:0 0 8px #ffecfa,0 0 20px #f52c9c;opacity:0}
+.rush-arrival.is-playing .rush-hearts i{animation:romanceRise 2.6s calc(var(--n)*-.24s) ease-out infinite}
+@keyframes romanceRise{0%{opacity:0;transform:translateY(0) rotate(-15deg) scale(.5)}20%,70%{opacity:.8}100%{opacity:0;transform:translateY(-115svh) rotate(20deg) scale(1.3)}}
+@media(prefers-reduced-motion:reduce){.rush-hearts{display:none}}
+.rush-arrival.is-reduced .rush-hearts{display:none}

@@ -1,0 +1,51 @@
+/* The environment and timing carry the spectacle, beyond the decorative frame. */
+body.wealth{background:radial-gradient(ellipse at 50% 15%,#661c5b66,transparent 65%),#080411}
+.wealth .phone{background:#11091c;isolation:isolate}
+.wealth #start,.wealth #play{background:linear-gradient(#110a2238,#160c2455),url('/assets/love/japan-stage.png') center top/100% 100% no-repeat}
+.wealth #play{position:relative;border-radius:20px}
+.wealth .play-header{position:relative;margin-bottom:20px;padding:20px 16px 16px;border:1px solid #edc77a55;border-radius:14px;background:linear-gradient(115deg,#200d29c9,#171327b5);box-shadow:inset 0 0 20px #e1a05a13,0 7px 20px #0006}
+.wealth .age-line strong{color:#ffdf92;text-shadow:0 2px #54251f,0 0 24px #e4a45155}
+.wealth .scene{color:#fff0d8;font-size:13px;text-shadow:0 2px #19061d}
+.wealth .cabinet{background:radial-gradient(ellipse at 50% 0,#661d5266,transparent 65%),linear-gradient(145deg,#241329e8,#0a1024f5) padding-box,linear-gradient(135deg,#ffc56c,#9c69d9,#ffb8dc) border-box;box-shadow:0 0 45px #ed7bbf30,0 15px 45px #000b}
+.wealth .reel{background:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--lamp) 18%,#271d35),#101022 80%) padding-box,linear-gradient(145deg,#fff7e6,var(--lamp) 20%,var(--lamp-dim) 47%,#101326 51%,var(--lamp) 82%,#fff6d4) border-box}
+.wealth .window .gain{filter:drop-shadow(0 3px 0 #0e0617) drop-shadow(0 0 12px #ffd3e955)}
+.wealth .metrics{padding:15px 12px;border-radius:10px;background:#100c23ba;box-shadow:inset 0 1px #f7c88433}
+/* Every effect changes the whole scene's palette, then delivers a distinct text impact. */
+.wealth[data-effect] #play{filter:brightness(.55) saturate(.6);transition:filter .2s}
+.wealth[data-effect='gold'] .cabinet{box-shadow:0 0 70px #ffd16c99}
+.wealth[data-effect='rainbow'] .cabinet,.wealth[data-effect='rush'] .cabinet{box-shadow:0 0 80px #ff6fc899,0 0 120px #69c6ff88}
+.wealth[data-effect='freeze'] .cabinet{box-shadow:0 0 80px #bcd8ffaa}
+.cutin-dialog::backdrop{background:radial-gradient(ellipse at 50% 45%,#10051f22,#07030fc9);animation:anticipation .35s ease-out both}
+.cutin-dialog[data-kind='gold']::backdrop{background:radial-gradient(ellipse,#7a3f0833,#100706dd)}
+.cutin-dialog[data-kind='freeze']::backdrop{background:radial-gradient(ellipse,#18073977,#02040fef)}
+.cutin-surround{position:fixed;inset:0;width:100vw;height:100svh;mask-image:radial-gradient(ellipse,#0005 15%,#000b 55%,#000 100%)}
+.cutin-surround::before{opacity:.7;filter:brightness(.6) saturate(1.35)}
+.cutin-dialog[data-kind='gold']{--word-mask:url('/assets/love/cutin-gold-word.png');--scene-time:1.4s}
+.cutin-dialog[data-kind='rainbow']{--word-mask:url('/assets/love/cutin-rainbow-word.png');--scene-time:1.6s}
+.cutin-dialog[data-kind='freeze']{--word-mask:url('/assets/love/freeze-word.png');--scene-time:1.8s}
+.cutin-dialog.is-playing .cutin-scene,.cutin-dialog[data-kind='rainbow'].is-playing .cutin-scene,.cutin-dialog[data-kind='freeze'].is-playing .cutin-scene{animation:cinemaSlash var(--scene-time) cubic-bezier(.12,.85,.2,1) both}
+.cutin-dialog.is-playing .cutin-surround{animation:cinemaAura var(--scene-time) ease-out both}
+.cutin-copy h2{position:relative;isolation:isolate}
+.cutin-copy h2::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 30%,#fffbdce6 48%,transparent 60%);background-size:250% 100%;mask:var(--word-mask) left center/contain no-repeat;mix-blend-mode:screen;opacity:0}
+.cutin-dialog.is-playing .cutin-word-image{animation:metalImpact var(--scene-time) cubic-bezier(.18,.8,.22,1) both}
+.cutin-dialog.is-playing .cutin-copy h2::after{animation:metalSweep var(--scene-time) ease-out both}
+.cutin-dialog[data-kind='rainbow'].is-playing .cutin-word-image{animation:rainbowImpact var(--scene-time) cubic-bezier(.18,.8,.22,1) both}
+.cutin-dialog[data-kind='freeze'].is-playing .cutin-word-image{animation:awakenImpact var(--scene-time) cubic-bezier(.18,.8,.22,1) both}
+.cutin-dialog[data-kind='freeze'] .cutin-copy h2::after{mask-position:center}
+.cutin-dialog.is-playing .cutin-portrait{animation:portraitReveal var(--scene-time) ease-out both}
+.cutin-dialog.is-playing .cutin-sweep::after{animation:cutinSheen 1s .55s ease-out both}
+.cutin-top{letter-spacing:.15em}
+.rush-arrival .rush-arrival-logo{width:min(88vw,69svh,660px)}
+.rush-arrival.is-playing .rush-arrival-logo{animation:romanceJackpot 2.6s cubic-bezier(.16,.8,.2,1) both}
+.rush-arrival .rush-orbit{border-color:#ffacdb;box-shadow:0 0 25px #ff90d4,inset 0 0 35px #ffbfed}
+@keyframes anticipation{from{opacity:.2}to{opacity:1}}
+@keyframes cinemaSlash{0%,8%{opacity:0;transform:translateX(125%) skewY(-6deg)}24%{opacity:1;transform:translateX(0) skewY(-6deg)}29%{transform:translateX(-2%) skewY(-6deg)}35%,83%{opacity:1;transform:translateX(0) skewY(-6deg)}100%{opacity:0;transform:translateX(-130%) skewY(-6deg)}}
+@keyframes cinemaAura{0%,10%{opacity:0;transform:scale(.75)}27%,80%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.1)}}
+@keyframes metalImpact{0%,17%{opacity:0;transform:scale(1.7) translateX(-15%)}29%{opacity:1;transform:scale(.94)}37%,86%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.03)}}
+@keyframes rainbowImpact{0%,15%{opacity:0;transform:perspective(600px) rotateY(-55deg) scale(1.6)}30%{opacity:1;transform:perspective(600px) rotateY(7deg) scale(1.08)}39%,84%{opacity:1;transform:perspective(600px) rotateY(0) scale(1)}100%{opacity:0;transform:scale(1.06)}}
+@keyframes awakenImpact{0%,25%{opacity:0;transform:scale(.2);filter:blur(12px) brightness(2)}40%{opacity:1;transform:scale(1.2);filter:blur(0) brightness(1.6)}49%,86%{opacity:1;transform:scale(1);filter:brightness(1)}100%{opacity:0;transform:scale(1.1)}}
+@keyframes metalSweep{0%,35%{opacity:0;background-position:100% 0}45%{opacity:1}70%{opacity:0;background-position:-100% 0}100%{opacity:0}}
+@keyframes portraitReveal{0%,13%{opacity:0;translate:12% 0}32%,85%{opacity:1;translate:0 0}100%{opacity:0}}
+@keyframes romanceJackpot{0%,7%{opacity:0;transform:scale(.2) rotate(-15deg);filter:blur(8px) brightness(2)}21%{opacity:1;transform:scale(1.16) rotate(3deg);filter:blur(0) brightness(1.25)}30%{transform:scale(.96) rotate(-1deg);filter:brightness(1)}40%,85%{opacity:1;transform:scale(1) rotate(0);filter:drop-shadow(0 10px 15px #39052caa)}100%{opacity:0;transform:scale(1.12)}}
+@media(prefers-reduced-motion:reduce){.cutin-dialog *,.cutin-dialog::backdrop{animation:none!important}.cutin-word-image,.cutin-portrait,.cutin-scene{opacity:1!important;translate:0 0!important}.cutin-word-image{transform:none!important}.cutin-surround{opacity:.5!important;transform:none!important}.cutin-copy h2::after{display:none}.wealth[data-effect] #play{transition:none}}
+.cutin-dialog.is-reduced *{animation:none!important}.cutin-dialog.is-reduced .cutin-word-image{opacity:1;transform:none}.cutin-dialog.is-reduced .cutin-portrait{opacity:1;translate:0 0}

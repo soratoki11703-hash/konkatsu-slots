@@ -1,0 +1,12 @@
+/* A wedding-luck medallion; the live label remains accessible and crisp. */
+.wealth #spin{position:relative;isolation:isolate;overflow:visible;border:0;background:none;box-shadow:none;transition:transform .12s ease,filter .2s ease}
+.wealth #spin .spin-medallion{position:absolute;display:block;inset:-3px;width:calc(100% + 6px);height:calc(100% + 6px);object-fit:contain;pointer-events:none;z-index:-1;filter:drop-shadow(0 5px 0 #3f1120) drop-shadow(0 9px 12px #0009)}
+.wealth #spin .spin-copy{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;position:relative;width:100%;height:100%;padding-top:5px;pointer-events:none}
+.wealth #spin b{font:900 clamp(29px,8.3cqw,36px)/1.3 var(--sans);letter-spacing:.04em;color:#fff0ba;-webkit-text-stroke:.6px #ffedab;paint-order:stroke fill;text-shadow:0 2px 0 #6a1822,1px 3px 0 #3d0d19,0 0 10px #ffd47d66}
+.wealth #spin small{font:900 9px/1.4 var(--sans);letter-spacing:.08em;color:#ffebcc;max-width:100%;margin:0;text-shadow:0 1px 2px #4a1022}
+.wealth #spin:active{transform:translateY(4px) scale(.97);box-shadow:none}
+.wealth #spin:active .spin-medallion{filter:drop-shadow(0 1px 0 #3f1120) drop-shadow(0 4px 7px #0009)}
+.wealth #spin[aria-busy='true'] .spin-medallion{filter:drop-shadow(0 3px 0 #3f1120) brightness(.82) saturate(.8)}
+.wealth .rush-active #spin::after{content:'';position:absolute;inset:-6px;z-index:-2;border-radius:50%;background:conic-gradient(#ff4d93,#ffd671,#8fffc7,#81b9ff,#d5a0ff,#ff4d93);filter:blur(6px);opacity:.65;animation:medalAura 3s linear infinite;pointer-events:none}
+@keyframes medalAura{to{rotate:360deg}}
+@media(prefers-reduced-motion:reduce){.wealth #spin{transition:none}.wealth .rush-active #spin::after{animation:none}}

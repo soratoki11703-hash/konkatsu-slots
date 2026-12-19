@@ -1,0 +1,31 @@
+/* A compact Japanese game entrance: one title, six powers, and a clear start. */
+.wealth #start{padding:20px 24px 30px;background:linear-gradient(#110a2220,#11091c66 50%,#0e081bdd),url('/assets/love/japan-stage.png') center top/100% 100% no-repeat}
+.wealth #start .hero{padding:0}
+.wealth #start h1{margin:-5px -16px -8px;line-height:1;min-height:0}
+.japan-title-art{display:block;width:100%;height:260px;object-fit:contain;filter:drop-shadow(0 7px 12px #14041399)}
+.wealth #start .subtitle{font:900 16px/1.5 var(--sans);margin:0 0 7px;color:#fff2c9;text-shadow:0 2px 3px #19051f}
+.wealth #start .intro{font-size:11px;line-height:1.8;margin:0 auto 16px;color:#efe1d4;white-space:pre-line}
+.wealth #start .preview{gap:7px;margin:14px 10px 20px;transform:none}
+.wealth #start .mini-reel{display:flex;align-items:center;justify-content:space-between;gap:4px;min-height:40px;padding:5px 8px;border-radius:6px;border-width:2px;background:linear-gradient(#241428e8,#120d24e8) padding-box,linear-gradient(135deg,#fff0b1,var(--lamp),#5b254b) border-box}
+.wealth #start .mini-reel span{font-size:12px;white-space:nowrap}
+.wealth #start .mini-reel b{font-size:22px;line-height:1.2}
+.wealth #entry{position:relative;isolation:isolate;margin:0;padding:22px 20px 24px;border:1px solid #e8c37a99;border-radius:14px;background:linear-gradient(140deg,#2d152de8,#100c22f5);box-shadow:0 0 0 4px #120b19aa,0 14px 30px #0008,inset 0 1px #ffeec355}
+.wealth #entry::before,.wealth #entry::after{content:'';position:absolute;width:28px;height:28px;pointer-events:none;border-color:#f8dc9d;border-style:solid;border-width:3px 0 0 3px;left:7px;top:7px;border-radius:7px 0 0}
+.wealth #entry::after{left:auto;top:auto;bottom:7px;right:7px;transform:rotate(180deg)}
+.wealth .gender-picker{margin-bottom:18px}
+.wealth .gender-picker legend{font-size:12px;letter-spacing:.12em;color:#f2d8a4;margin-bottom:11px}
+.wealth .gender-picker>div{gap:12px}
+.wealth .gender-picker label{min-height:48px;border-radius:7px;border-color:#916847;background:linear-gradient(#292039,#151126);color:#c8b7c5;font-size:20px;box-shadow:inset 0 1px #fff2}
+.wealth .gender-picker label:has(input:checked){background:linear-gradient(125deg,#781d3d,#3b1336);color:#fff3d2;border-color:#ffdd8a;box-shadow:0 0 0 2px #2a1028,0 0 15px #e66b8e44,inset 0 0 0 2px #ffcd8b30}
+.wealth #entry .field{margin:0 0 22px}
+.wealth #entry .field>span{font-size:13px;color:#fff0d5;margin-bottom:9px}
+.wealth #entry .field small{font-size:9px;color:#bfaebc;margin-left:7px}
+.wealth #name,.wealth #partner{height:48px;padding:10px 13px;background:#0e0c1de6;border:1px solid #c39c62;border-radius:6px;font-size:16px;color:#fff1d9;box-shadow:inset 0 2px 8px #0008}
+.wealth #startButton{width:100%;min-height:65px;border-radius:10px;border:2px solid #ffe7a4;background:linear-gradient(#e35b64,#ac253e 44%,#78162f 49%,#b42a48 82%,#e15b66);box-shadow:0 0 0 3px #4c132b,0 5px 0 3px #170c1d,inset 0 0 0 2px #eea76c66,0 0 20px #f75a8c33}
+.wealth #startButton b{font:900 24px/1.4 var(--sans);letter-spacing:.08em;-webkit-text-stroke:0;text-shadow:0 2px #511125}
+.wealth #startButton small{font-size:10px;letter-spacing:.1em;margin-top:3px}
+.wealth #start .goal{font-size:10px;line-height:1.7;margin:20px 6px 10px}
+.wealth #start .start-footer{margin-top:12px;padding-top:10px;gap:9px}
+.wealth #start .start-footer a,.wealth #start .text-button{font-size:10px;color:#e3c99e}
+.wealth #start .disclaimer{font-size:9px;color:#a392a9;line-height:1.7;margin-top:15px}
+@media(max-width:380px){.wealth #start{padding-inline:18px}.japan-title-art{height:225px}.wealth #entry{padding:19px 16px 22px}.wealth #start .mini-reel{padding:5px 6px}.wealth #start .mini-reel span{font-size:10px}.wealth #start .mini-reel b{font-size:20px}.wealth #startButton b{font-size:21px}}

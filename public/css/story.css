@@ -1,0 +1,119 @@
+*{box-sizing:border-box} :host{position:fixed;inset:0;z-index:2147483000;overflow:auto;overscroll-behavior:contain;background:#11132a;color:#fff8ec;font:500 15px/1.8 "Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;text-align:left;letter-spacing:.015em;-webkit-text-size-adjust:100%}
+:host([hidden]),[hidden]{display:none!important}h1,h2,h3,p,form,figure,fieldset,ol,ul{margin:0;padding:0}a,button,input,select{font:inherit;color:inherit;letter-spacing:inherit;touch-action:manipulation}
+button,a{cursor:pointer;transition:filter .2s,transform .15s;background:none;border:0;padding:0;text-decoration:none}button:hover,a:hover{filter:brightness(1.09)}button:active,a:active{transform:scale(.985)}button:disabled{cursor:default;filter:saturate(.35);opacity:.63}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #88dbff;outline-offset:3px} :focus:not(:focus-visible){outline:0}
+main{--ac:#ffda92;--ink:#432444;--low:#c2bbd4;--tint:#eed09e;--button:linear-gradient(120deg,#ffefba,#ffd282 65%,#fbb676);--panel:linear-gradient(150deg,#262444,#1a1933 77%);--serif:'Hiragino Mincho ProN','Yu Mincho','YuMincho',serif;
+ min-height:100dvh;padding:calc(22px + env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom));display:grid;align-content:safe center;justify-items:center;position:relative;isolation:isolate;background:radial-gradient(ellipse at 65% 18%,#673d664d,transparent 48%),radial-gradient(ellipse at 28% 67%,#41417f70,transparent 65%),#101228}
+main:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.65;pointer-events:none;background-image:radial-gradient(1px 1px at 30% 30%,#ffd89b 30%,transparent 95%),radial-gradient(1px 1px at 62% 80%,#ffefe0 30%,transparent 95%),radial-gradient(1.5px 1.5px at 10% 20%,#ffe2af 15%,transparent 90%);background-size:93px 126px,177px 156px,227px 232px}
+.first{--ac:#ffc0c4;--ink:#542039;--button:linear-gradient(120deg,#ffd9c9,#ffaeb6);--panel:linear-gradient(145deg,#3b2545,#241c39 90%);--tint:#ffc9b8}
+main.first{background-color:#23162e}
+.wrap{width:100%;max-width:474px;min-width:0;animation:appear .36s ease both}
+.wide{max-width:880px}.book{max-width:640px}.center{text-align:center}
+h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.45;font-feature-settings:"palt";text-wrap:balance;word-break:auto-phrase}
+h1{font-size:clamp(26px,5vw,39px);letter-spacing:.07em}h2{font-size:clamp(23px,5.6vw,29px);letter-spacing:.045em}h3{font-size:20px}
+.k{font:700 11px/1.6 Georgia,serif;color:var(--ac);letter-spacing:.23em}
+.card{background:var(--panel);box-shadow:0 16px 44px #07091a66,0 2px 6px #11112688,inset 0 0 0 4px #ffffff03;border:1px solid color-mix(in srgb,var(--ac) 47%,transparent);border-radius:23px;overflow:hidden}
+.art{aspect-ratio:800/420;position:relative;overflow:hidden;background:#47396a}.art svg{display:block;width:100%;height:100%}.art:after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 -1px 0 #ffe5b65c}
+.num{position:absolute;left:16px;top:15px;color:#fff4d7;font:700 11px Georgia;letter-spacing:.18em;background:#21182d9c;border:1px solid #fff0cd69;border-radius:22px;padding:7px 13px}
+.pad{padding:24px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;width:100%;padding:12px 16px;border-radius:14px;background:var(--button);color:var(--ink);font-size:16px;line-height:1.55;font-weight:800;border:1px solid #fff6d87a;box-shadow:0 3px 0 #0003,inset 0 0 12px #fff5;margin-top:18px}
+.btn.go:after{content:"→";font:700 19px/1 sans-serif}
+.link{color:var(--ac);font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:3px 4px;font-weight:600}
+.note{font-size:12px;line-height:1.7;color:var(--low);overflow-wrap:anywhere}
+.foot{display:flex;align-items:center;justify-content:center;gap:21px;margin:19px auto 0;flex-wrap:wrap}.foot .link{color:#e1d7e8}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px;min-height:40px}.top strong{font-family:var(--serif);font-size:17px}.top .link{color:var(--low);font-size:13px}
+.outline{display:block;width:100%;background:#0b0b203d;min-height:44px;padding:9px 14px;border-radius:11px;border:1px solid #cdc4f04d;font-size:15px;line-height:1.5;color:#fff}
+details,summary{font-size:14px;line-height:1.8}summary{cursor:pointer;color:var(--ac);padding:12px 0}details{margin-top:11px}details[open] summary{margin-bottom:4px}details>p,.copy{font-size:14px;color:#e0ddeb;line-height:1.85}
+details+details{border-top:1px solid #ffffff24;margin-top:0}
+.row{display:flex;align-items:center;gap:10px;justify-content:space-between}.row>*{flex:1;min-width:0}.outline{font-size:13px;font-weight:600;padding-inline:8px;text-align:center}
+.caption{font-size:12px;color:var(--ac);letter-spacing:.08em;font-weight:700}.divider{height:1px;background:#ffddb93f;margin:20px auto}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:10px 0 16px}.stats span{background:#16142b8c;padding:7px 0;border-radius:9px;font-size:12px}.stats b{margin-left:6px;color:var(--ac);font:700 17px Georgia}
+.timeline{text-align:left;list-style:none}.timeline li{border-top:1px solid #ffffff20;padding:15px 0;overflow-wrap:anywhere}.timeline li b{color:var(--ac);font-size:13px}.timeline li p{font-size:13px;line-height:1.83;margin:7px 0 0;color:#e7deee}.timeline li strong{display:block;margin:6px 0}
+.shelf{margin:17px 0 0}.shelf h3{color:var(--ac);font-size:18px}.shelf button{display:block;width:100%;color:inherit;border-bottom:1px solid #ffffff20;text-align:left;padding:13px 7px;position:relative}.shelf b{display:block;color:#fff7e8;font:700 18px/1.7 var(--serif)}.shelf small{color:var(--low)}.shelf button:after{content:'›';position:absolute;right:6px;top:21%;font-size:24px;color:var(--ac)}
+.review h3{color:var(--ac);margin:19px 0 7px}.review h3:first-child{margin-top:0}.review p{font-size:14px;line-height:1.9}.review .btn{font-size:14px}.review a{text-decoration:underline}
+@keyframes appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-width:680px){main{padding:calc(12px + env(safe-area-inset-top)) 13px calc(22px + env(safe-area-inset-bottom))}.pad{padding:19px}.foot{gap:10px}.art .num{font-size:10px}}
+@media(max-width:350px){.pad{padding:14px}.btn{font-size:14px}.line{font-size:13px;gap:5px}.k{letter-spacing:.12em}.line svg{width:20px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+.wrap:focus{outline:none}
+
+/* 公式サイトに合わせた結婚相談所の案内。実際の結果と見本で共用する。 */
+:host([data-inline]) {
+  display:block;position:static;inset:auto;z-index:auto;width:100%;height:auto;
+  overflow:visible;background:#fffdfb;color:#392f2e;text-shadow:none;
+}
+:host([data-inline]) main,.wrap:has(.cv),main:is([data-screen=library],[data-screen=review]) {
+  --ac:#9d394e;--low:#705f59;--ink:#382e2a;--rule:#e9dcd5;--panel:white;
+  --button:#aa4054;--tint:#9d394e;color:var(--ink);background:#fffdfb;
+}
+:host([data-inline]) main {display:block;min-height:0;padding:0}
+:host([data-inline]) main::before,:host([data-inline]) main::after {display:none}
+:host([data-inline]) .wrap {animation:none;width:100%;max-width:none}
+:host([data-inline]) :focus-visible {outline-color:var(--ac);outline-offset:3px}
+.cv.card {border:0;border-radius:0;box-shadow:none;background:#fffdfb}
+.cv .pad {padding:0}
+.consult {background:#fffdfb;border-top:1px solid var(--rule)}
+.consult-hero {
+  position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  min-height:clamp(112px,32vw,142px);padding:16px 6%;text-align:left;
+  background:#fffaf5 url('/assets/love/honkikon/bridal-anime.webp') center / cover no-repeat;
+}
+.consult-hero img {display:block;width:39%;height:auto;max-width:150px}
+.cv .k.orn {display:block;color:#8f3547;font:600 11px/1.5 "Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;letter-spacing:.08em;margin:9px 0 0}
+.consult-body,.report-tools {padding-inline:clamp(16px,5.4vw,25px)}
+.consult-body {padding-block:22px 12px}
+.cv h2 {font:700 clamp(20px,5.5vw,25px)/1.55 var(--serif);color:var(--ink);letter-spacing:.045em;text-wrap:balance;word-break:auto-phrase}
+.cv .copy {font-size:14px;line-height:1.9;text-align:left;line-break:strict;text-wrap:pretty;margin:9px 0 18px;color:#5b4d49}
+.cv a.line {
+  position:relative;display:flex;gap:8px;align-items:center;justify-content:center;
+  font-size:clamp(13px,3.8vw,16px);line-height:1.5;letter-spacing:0;font-weight:700;
+  border:none;border-radius:11px;
+  min-height:56px;margin:0;padding:14px 22px 14px 10px;box-shadow:none;
+}
+.cv .line svg {height:21px;width:21px;flex-shrink:0}
+.cv .line:after {content:'';position:absolute;right:16px;width:7px;height:7px;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg)}
+.cv .note {margin:12px 0 0;line-height:1.8;font-size:clamp(11px,3.1vw,12.5px);letter-spacing:0;color:var(--low)}
+.cv .note:empty {display:none}
+.cv details {margin:0}
+.cv summary {cursor:pointer;font-size:13px;list-style:none;color:#714a47;line-height:1.6;padding:13px 0;margin:0}
+.cv summary::-webkit-details-marker {display:none}
+.cv summary::after {content:'＋';color:var(--ac);margin-left:6px}
+.cv details[open] summary::after {content:'−'}
+.cv .line-help summary {padding:10px 0;font-size:12px;text-decoration:underline;text-underline-offset:3px}
+.cv .line-help p {font-size:13px;color:#5b4d49;text-align:left}
+.cv .line-id {display:flex;align-items:center;justify-content:center;gap:12px;margin-top:9px}
+.cv .line-id strong {letter-spacing:.05em;user-select:all;color:var(--ink);font-size:16px}
+.cv .line-id .outline {width:auto;min-height:40px;padding:6px 14px}
+.cv textarea {font:inherit;color:var(--ink);background:white}
+.report-tools {padding-block:0 22px;border-top:1px solid var(--rule)}
+.cv .outline {display:block;min-height:46px;color:var(--ac);border:1px solid #d8b5b9;background:#fff;font-size:13px;font-weight:600;padding-inline:4px;border-radius:9px}
+.cv .outline:hover {background:#f9edeb;filter:none}
+/* LINEの友だち追加とIDコピーのボタンだけに適用。 */
+.cv .consult :is(a.line,button) {
+  background:#06C755;color:#fff;border-color:transparent;filter:none;
+}
+@media (hover:hover) {
+  .cv .consult :is(a.line,button):hover {box-shadow:inset 0 0 0 100vmax rgb(0 0 0 / 10%)}
+}
+.cv .consult :is(a.line,button):active {box-shadow:inset 0 0 0 100vmax rgb(0 0 0 / 30%)}
+.cv .consult :is(a.line,button):focus-visible {outline-color:#006b32}
+.report-nav {padding:18px clamp(16px,5.4vw,25px) 0;border-top:1px solid var(--rule)}
+.report-nav button:last-child {color:white;background:var(--ac);border-color:var(--ac)}
+.cv .timeline li {border-top-color:var(--rule)}
+.cv .timeline li p {color:#65504a;font-size:13px;line-height:1.9}
+.cv .timeline .note,.result .timeline .note {display:block;color:var(--low);margin:4px 0}
+
+main:is([data-screen=library],[data-screen=review])::before {display:none}
+:is([data-screen=library],[data-screen=review]) .card {
+  border:1px solid var(--rule);background:white;box-shadow:0 10px 36px #64341b0b;border-radius:16px;
+}
+:is([data-screen=library],[data-screen=review]) :is(.btn,.outline) {background:#a53950;color:white;box-shadow:none;border:0;border-radius:10px}
+:is([data-screen=library],[data-screen=review]) .copy,
+:is([data-screen=library],[data-screen=review]) .foot .link,
+:is([data-screen=library],[data-screen=review]) .shelf b {color:var(--ink)}
+[data-screen=library] .shelf button {border-bottom-color:var(--rule)}
+@media(max-width:350px) {
+  .cv .line:after {right:12px}
+  .cv .line svg {width:17px}
+  .cv a.line {gap:5px}
+  .cv .copy {font-size:13px}
+}

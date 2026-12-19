@@ -1,0 +1,10 @@
+/* Japanese punctuation follows kinsoku rules; short labels wrap at phrases. */
+.wealth :is(.intro,.goal,.scene,#eventTitle,#eventText,#eventResult,.fate-description,.fate-title,.choice-body b){line-break:strict;word-break:normal;overflow-wrap:normal}
+.wealth :is(.intro,.goal,.scene,#eventText,#eventResult,.fate-description,#resultSubtitle,.history p,.event-probability){text-wrap:pretty;line-break:strict}
+.wealth :is(#eventTitle,.choice-body b){text-wrap:balance}
+.wealth .copy-unit{display:inline-block;max-inline-size:100%;white-space:normal;overflow-wrap:break-word;vertical-align:baseline}
+.wealth #eventChoices .choice-body b{font-size:clamp(14px,4.3vw,18px);line-height:1.6;overflow-wrap:normal}
+.wealth #eventTitle{font-size:clamp(22px,6vw,25px);line-height:1.6}
+.wealth #eventChoices .choice-body small{line-break:strict;word-break:normal;overflow-wrap:normal;text-wrap:pretty}
+.wealth .copy-note{display:block;margin-top:4px}
+.wealth :is(#startButton,#eventNext,#finishButton,.slot-tools button,.res-button) :is(b,small){word-break:keep-all}

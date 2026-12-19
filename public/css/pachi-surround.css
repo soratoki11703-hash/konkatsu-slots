@@ -1,0 +1,42 @@
+/* Illustrated machine frame with an open alpha window for the real reels. */
+.wealth .cabinet{padding:64px clamp(26px,7.8vw,36px) 52px;margin:12px -3px 25px;border-width:3px;background:linear-gradient(145deg,#33213d,#10162b 50%,#321c38) padding-box,linear-gradient(135deg,#ffc56c,#9c69d9,#ffb8dc) border-box}
+.wealth .cabinet::after{z-index:4;inset:-12px;border-radius:0;background:url('/assets/love/japan-cabinet-frame.png') center/100% 100% no-repeat;box-shadow:none}
+.wealth .cabinet::before{inset:8px;border-radius:10px;filter:drop-shadow(0 0 4px #ffe1ae)}
+.wealth .cabinet .marquee{position:relative;z-index:1;margin-bottom:18px;gap:10px;line-height:1.6}
+.wealth .cabinet .marquee span{min-width:0}
+.wealth .cabinet .marquee b{flex-shrink:0}
+.wealth .reel header{font-size:clamp(12px,3.6vw,17px);gap:3px;padding-inline:3px}
+.wealth .reel .grade{font-size:11px}
+.wealth .cabinet:has(.spinning)::before,.wealth .rush-active .cabinet::before{animation:lampParade 1.8s linear infinite;filter:drop-shadow(0 0 7px #ffb2ee)}
+/* Textured radial energy sits behind code-native moving rays and branching bolts. */
+.rush-energy{position:absolute;inset:-12%;background:#320d4a url('/assets/love/pachi-rainbow-burst.png') center/100% 100% no-repeat;opacity:.93;transform:scale(1)}
+.rush-spectrum{opacity:.23;mix-blend-mode:screen}
+.rush-burst{opacity:.32}
+.rush-arrival-stage>.pachi-aura{z-index:1}
+.rush-arrival-copy>b{margin-top:18px;padding:6px 16px;border-radius:30px;background:#220a3cbf;box-shadow:0 0 15px #fc78d466}
+.rush-arrival.is-playing .rush-energy{animation:energyApproach 2.6s ease-out both}
+.pachi-aura{position:absolute;inset:0;pointer-events:none;overflow:hidden;isolation:isolate}
+.pachi-aura-lines{position:absolute;inset:0;mix-blend-mode:screen}
+.pachi-aura-lines i{position:absolute;left:50%;top:50%;width:max(80vw,80svh);height:var(--thickness);transform:rotate(var(--angle));transform-origin:0 50%;background:linear-gradient(90deg,transparent 15%,hsl(var(--hue) 100% 72% / .15) 35%,#fff 90%);clip-path:polygon(22% 50%,100% 0,100% 100%);filter:drop-shadow(0 0 5px hsl(var(--hue) 100% 65%));opacity:.7}
+.pachi-lightning{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:#edfcff;stroke-width:2;filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 9px #b74aff);opacity:.85}
+.pachi-lightning path{stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.pachi-spark-ring{position:absolute;left:50%;top:50%;width:68%;aspect-ratio:1;border:3px dotted #fff9ca;border-radius:50%;box-shadow:0 0 15px #ffdf5a,inset 0 0 15px #ffdf5a;transform:translate(-50%,-50%);opacity:.6}
+.is-playing .pachi-aura-lines{animation:concentrationDrive 1.4s ease-out infinite}
+.is-playing .pachi-lightning{animation:lightningSurge 1.7s ease-in-out infinite alternate}
+.is-playing .pachi-spark-ring{animation:sparkExpansion 2.2s ease-out infinite}
+.cutin-surround{position:absolute;inset:-130px -30px;pointer-events:none;z-index:-1;opacity:0;overflow:hidden;mask-image:radial-gradient(ellipse,#000 25%,#0009 46%,transparent 72%)}
+.cutin-surround::before{content:'';position:absolute;inset:0;background:url('/assets/love/pachi-rainbow-burst.png') center/100% 100% no-repeat;opacity:.6}
+.cutin-dialog[data-kind='gold'] .cutin-surround{filter:sepia(.8) saturate(1.7)}
+.cutin-dialog[data-kind='freeze'] .cutin-surround{filter:hue-rotate(25deg)}
+.cutin-dialog.is-playing .cutin-surround{animation:cutinAura 1.75s ease-out both}
+.cutin-dialog[data-kind='rainbow'].is-playing .cutin-surround{animation-duration:2.05s}
+.cutin-dialog[data-kind='freeze'].is-playing .cutin-surround{animation-duration:2.4s}
+.cutin-surround .pachi-lightning{stroke-width:1.5}
+@keyframes concentrationDrive{from{transform:scale(.84);opacity:.25}to{transform:scale(1.15);opacity:.85}}
+@keyframes lightningSurge{0%{opacity:.3;stroke-dasharray:100 35;stroke-dashoffset:80}100%{opacity:.95;stroke-dasharray:160 15;stroke-dashoffset:0}}
+@keyframes sparkExpansion{0%{opacity:0;transform:translate(-50%,-50%) scale(.6)}30%{opacity:.8}100%{opacity:0;transform:translate(-50%,-50%) scale(1.8)}}
+@keyframes energyApproach{0%{opacity:0;transform:scale(.85)}12%,87%{opacity:.93}100%{opacity:0;transform:scale(1.18)}}
+@keyframes cutinAura{0%,100%{opacity:0;transform:scale(.8)}18%,78%{opacity:1;transform:scale(1)}}
+@media(max-width:380px){.wealth .cabinet{padding:60px 26px 48px}.wealth .cabinet::after{inset:-10px}.wealth .reels{gap:8px}}
+@media(prefers-reduced-motion:reduce){.pachi-aura *,.rush-energy,.cutin-surround,.wealth .cabinet::before{animation:none!important}.cutin-surround{opacity:.65}.rush-energy{opacity:.8}.pachi-aura-lines{opacity:.45}.pachi-lightning{opacity:.35}}
+.is-reduced .pachi-aura *,.is-reduced .rush-energy,.is-reduced .cutin-surround{animation:none!important}.is-reduced .cutin-surround{opacity:.65}

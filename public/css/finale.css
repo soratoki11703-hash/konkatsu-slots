@@ -1,0 +1,40 @@
+/* A photographic reveal, sized to the phone rather than a large empty dialog. */
+body.wealth:not(.childhood) #ladderPanel #ladder{position:static;animation:none;transform:none;filter:none}
+body.wealth:not(.childhood) #ladderPanel.fate-reveal{isolation:isolate;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:0;position:fixed;inset:0;margin:auto;width:min(430px,calc(100vw - 24px));height:min(780px,calc(100dvh - 32px));min-height:0;max-height:calc(100dvh - 32px);padding:24px;border:1px solid #e3c68b99;border-radius:22px;overflow:hidden;text-align:left;color:#fff4df;background:radial-gradient(ellipse at 50% 30%,#263446,#080e1c 70%);box-shadow:0 24px 70px #000b,0 0 0 4px #ffffff08}
+body.wealth:not(.childhood) #ladderPanel:not([open]){display:none}
+body.wealth:not(.childhood) #ladderPanel::backdrop{background:#040710d9;backdrop-filter:blur(10px)}
+body.wealth:not(.childhood) #ladderPanel h2{position:relative;z-index:2;width:fit-content;margin:0;padding:8px 12px;border:1px solid #f3ddb644;border-radius:30px;background:#080e1c66;color:#f1dcb3;font:800 11px/1.3 var(--sans);letter-spacing:.16em;backdrop-filter:blur(6px)}
+body.wealth:not(.childhood) #ladder{display:flex;align-items:flex-end;min-height:0;margin:0;padding:0;animation:none}
+body.wealth:not(.childhood) .fate-photo{position:absolute;inset:0;z-index:0;height:100%;width:100%;margin:0;border:0;border-radius:0;overflow:hidden}
+body.wealth:not(.childhood) .fate-photo img{width:100%;height:72%;object-fit:cover;object-position:50% 28%;animation:finalePhoto 1.1s ease-out both}
+body.wealth:not(.childhood) .fate-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(#07102055,transparent 25%,#080e1c20 40%,#080e1ce8 68%,#080e1c 88%)}
+body.wealth:not(.childhood) .fate-content{position:relative;z-index:1;width:100%;padding-top:24px;animation:finaleCopy .65s .1s both}
+body.wealth:not(.childhood) .fate-category{display:block;font:800 11px/1.5 var(--sans);color:#dacaa9;letter-spacing:.18em;margin-bottom:10px}
+body.wealth:not(.childhood) .fate-title{margin:0;color:#fff1cc;font:900 clamp(30px,8.5vw,44px)/1.35 var(--serif);letter-spacing:.01em;text-shadow:0 3px 18px #000a;overflow-wrap:anywhere}
+body.wealth:not(.childhood) .fate-description{color:#d3d6de;font:600 12px/1.9 var(--sans);margin:14px 0 18px}
+body.wealth:not(.childhood) .fate-target{display:block;text-wrap:balance;word-break:keep-all;overflow-wrap:normal}
+body.wealth:not(.childhood) .fate-vow{display:block;font:800 16px/1.6 var(--sans);letter-spacing:.12em;margin-top:5px;color:#eddbba}
+body.wealth:not(.childhood) .fate-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #e3c68b33;padding-top:13px;font:700 10px/1.5 var(--sans);color:#b8bdcc}
+body.wealth:not(.childhood) .fate-meta strong{font:800 29px/1 var(--num);letter-spacing:-.03em;color:#f6dfab;white-space:nowrap}
+body.wealth:not(.childhood) .fate-meta small{font:800 13px var(--sans);margin-left:3px}
+body.wealth:not(.childhood) #finishButton{position:relative;z-index:2;width:100%;margin:22px 0 8px;min-height:56px;flex:none;padding:14px 12px;border:1px solid #f7d5ae99;border-radius:12px;background:linear-gradient(#c64d5c,#8f243e);color:#fff2dc;font:900 16px/1.4 var(--sans);letter-spacing:.04em;text-shadow:0 1px 2px #430b22}
+body.wealth:not(.childhood) #ladderPanel[data-tier='6'],body.wealth:not(.childhood) #ladderPanel[data-tier='7']{border-color:#f4d69f;box-shadow:0 24px 70px #000b,0 0 24px #d7986655}
+body.wealth:not(.childhood) #ladderPanel[data-tier='6'] .fate-title,body.wealth:not(.childhood) #ladderPanel[data-tier='7'] .fate-title{color:#ffe4a1;text-shadow:0 3px 20px #0009}
+body.wealth:not(.childhood) #ladderPanel[data-phase='waiting'] #ladder{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:12px}
+body.wealth:not(.childhood) .fate-seal{width:100px;height:100px;margin:15px auto;border:1px solid #e9ce98;border-radius:50%;font:900 52px/98px var(--serif);box-shadow:0 0 0 8px #e9ce980b,0 0 40px #e9ce9820}
+body.wealth:not(.childhood) .fate-question{font:700 12px var(--sans);color:#bfc8d7}
+body.wealth:not(.childhood) .fate-suspense{font:900 22px/1.5 var(--serif);color:#f6e0b4}
+@keyframes finalePhoto{from{transform:scale(1.06);opacity:0}to{transform:scale(1);opacity:1}}
+body.wealth:not(.childhood) .fate-doors{position:absolute;inset:0;z-index:0;background:linear-gradient(#080d1c77,#080d1cee),url('/assets/love/japan-phone-stage.png') center/cover}
+body.wealth:not(.childhood) .fate-doors::before,body.wealth:not(.childhood) .fate-doors::after{content:'';position:absolute;top:0;bottom:0;width:50%;background:linear-gradient(100deg,#0b111de8,#1a2331d9);animation:finaleDoor 1.4s ease-in both}
+body.wealth:not(.childhood) .fate-doors::before{left:0;border-right:1px solid #ffe8a699;--door-shift:-12%}
+body.wealth:not(.childhood) .fate-doors::after{right:0;border-left:1px solid #ffe8a655;--door-shift:12%}
+body.wealth:not(.childhood) .fate-waiting{position:relative;z-index:1;text-align:center;filter:drop-shadow(0 2px 15px #070b18)}
+body.wealth:not(.childhood) .fate-waiting>span{font:700 10px/1.8 var(--sans);color:#d3c5aa;letter-spacing:.08em}
+body.wealth:not(.childhood) .fate-waiting p{font:900 clamp(24px,7vw,31px)/1.7 var(--serif);color:#fff0cb;margin:20px 0}
+body.wealth:not(.childhood) .fate-waiting i{display:block;margin:auto;width:44px;height:2px;background:#f4da9b;box-shadow:0 0 14px #f4da9b;animation:fatePulse .8s infinite alternate}
+@keyframes finaleDoor{0%,65%{transform:none}100%{transform:translateX(var(--door-shift));opacity:.6}}
+@keyframes finaleCopy{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+@media(max-height:680px){body.wealth:not(.childhood) #ladderPanel.fate-reveal{padding:18px;height:calc(100dvh - 24px);max-height:calc(100dvh - 24px);border-radius:18px}body.wealth:not(.childhood) .fate-title{font-size:30px}body.wealth:not(.childhood) .fate-description{font-size:11px;margin:10px 0 12px}body.wealth:not(.childhood) #finishButton{margin-top:16px;min-height:50px}body.wealth:not(.childhood) .fate-content{padding-top:12px}}
+@media(max-height:450px){body.wealth:not(.childhood) #ladderPanel.fate-reveal{overflow-y:auto}body.wealth:not(.childhood) .fate-content{padding-top:90px}body.wealth:not(.childhood) .fate-title{font-size:26px}}
+@media(prefers-reduced-motion:reduce){body.wealth:not(.childhood) .fate-photo img,body.wealth:not(.childhood) .fate-content{animation:none}}

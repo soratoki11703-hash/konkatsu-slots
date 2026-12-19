@@ -1,0 +1,16 @@
+/* Top-layer dialogs must use the same 430 × 932 bounds as the game, not a wider browser. */
+.wealth #cutinDialog,.wealth #rushArrival{--effect-safe-top:max(16px,env(safe-area-inset-top),var(--mock-safe-top,0px));--effect-safe-bottom:max(16px,env(safe-area-inset-bottom),var(--mock-safe-bottom,0px));position:fixed;inset:0;margin:auto;padding:0;max-width:none;max-height:none;border:0;box-sizing:border-box}
+/* Leave room for the lightning contour, glow and the largest animation pose. */
+.wealth #cutinDialog{width:min(calc(100vw - 40px),390px,calc((100dvh - var(--effect-safe-top) - var(--effect-safe-bottom) - 40px)*16/9));height:auto;aspect-ratio:16/9;overflow:visible}
+.wealth #cutinDialog .cutin-scene{width:100%;height:100%;transform:none;transform-origin:center;animation-name:containedCutin;filter:drop-shadow(0 0 8px #ecd8ff99)}
+.wealth #cutinDialog .anime-cutin-art{width:100%;height:100%;object-fit:contain;clip-path:none}
+.wealth #cutinDialog.is-playing .cutin-scene{animation:containedCutin var(--scene-time) cubic-bezier(.12,.85,.2,1) both}
+.wealth #rushArrival{width:min(100vw,430px);height:min(100dvh,932px);overflow:hidden;container-type:size}
+.wealth #rushArrival .rush-arrival-copy{padding:calc(var(--effect-safe-top) + 16px) 24px calc(var(--effect-safe-bottom) + 16px);min-width:0;min-height:0}
+.wealth #rushArrival .rush-arrival-logo{width:min(76cqw,340px,calc((100cqh - var(--effect-safe-top) - var(--effect-safe-bottom) - 32px)*.8));height:auto;max-width:100%;max-height:none;flex:none;object-fit:contain;transform-origin:center}
+.wealth #rushArrival.is-playing .rush-arrival-logo{animation:containedJackpot 2.6s cubic-bezier(.16,.8,.2,1) both}
+.wealth #eventNext:disabled{opacity:.4;cursor:default;filter:saturate(.4);transform:none}
+@keyframes containedCutin{0%,5%{opacity:0;transform:translateX(6%) scale(.88)}22%{opacity:1;transform:translateX(-.5%) scale(.98)}30%,82%{opacity:1;transform:none}100%{opacity:0;transform:translateX(-6%) scale(.92)}}
+@keyframes containedJackpot{0%,7%{opacity:0;transform:scale(.2) rotate(-6deg);filter:blur(8px) brightness(2)}21%{opacity:1;transform:scale(1.08) rotate(2deg);filter:blur(0) brightness(1.25)}30%{transform:scale(.96) rotate(-1deg);filter:brightness(1)}40%,85%{opacity:1;transform:none;filter:drop-shadow(0 10px 15px #39052caa)}100%{opacity:0;transform:scale(1.03)}}
+@media(prefers-reduced-motion:reduce){.wealth #cutinDialog .cutin-scene,.wealth #rushArrival .rush-arrival-logo{animation:none!important;opacity:1!important;transform:none!important}}
+.wealth #cutinDialog.is-reduced .cutin-scene,.wealth #rushArrival.is-reduced .rush-arrival-logo{animation:none!important;opacity:1!important;transform:none!important}

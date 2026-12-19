@@ -1,0 +1,127 @@
+/* 本編のスロットは元のスタイルのまま。以下は試し回し、更新した後日談、相談ボタン用。 */
+.wealth .showcase-panel[hidden],.wealth .demo-return[hidden],.wealth .trial-roll .slot-tools:not(.demo-return),.wealth #result .res-scroll>[hidden]{display:none!important}
+.wealth .trial-roll .demo-return{grid-column:3}
+.wealth .demo-return button{font-size:clamp(10px,3.1cqw,13px);white-space:nowrap}
+.wealth .showcase-panel{padding-bottom:calc(22px + env(safe-area-inset-bottom))}
+.wealth .showcase-panel .demo-choose{background:linear-gradient(145deg,#74365052,#270d24aa);border:1px solid #edc87b82;border-radius:12px;margin:17px 0 19px;padding:10px 10px 16px}
+.wealth .demo-choose b{font-size:16px;color:#ffe4b2}.wealth .demo-choose small{color:#eedacd;font-size:11px;line-height:1.6}
+.wealth .demo-buttons{margin-top:13px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wealth .demo-buttons button{font:900 15px/1.3 var(--sans);min-height:48px;border:1px solid #ffe9a7;border-radius:9px;color:#fff8cb;background:linear-gradient(#dea157,#a15e0d 47%,#743b19 50%,#99551b);box-shadow:inset 0 1px 0 #fff3,0 3px 3px #0004;text-shadow:0 1px 3px #331000}
+.wealth .demo-buttons [data-roll=rainbow]{background:linear-gradient(110deg,#bc2869,#89429c,#3279ae,#267f75);color:white}
+.wealth .demo-buttons [data-roll=freeze]{background:linear-gradient(#584284,#2e3264 50%,#25194e);color:#e0ebff;border-color:#adb6fa}
+.wealth .demo-buttons [data-roll=rush]{background:linear-gradient(#e05e80,#ad244e 46%,#831532 50%,#bb284c);color:#fff1f4;border-color:#ffb6cc}
+.wealth .showcase-buttons [data-show=end]{grid-column:1/-1}.wealth .showcase-panel .showcase-loop:last-child{font-size:14px;border-color:#e8bf81a8;color:#fff0ca}
+body.childhood #ladderPanel.fate-reveal{height:fit-content}
+@media(max-height:690px){
+ body.wealth:not(.childhood) #ladderPanel.fate-reveal{padding:16px}
+ .wealth.childhood #ladderPanel.fate-reveal{min-height:0;max-height:calc(100dvh - 26px);padding:13px}
+ body.childhood #ladderPanel h2{margin-bottom:10px}
+}
+
+/* 本編の二択はリールと同じ画面に重ねる。 */
+.wealth #eventDialog {
+  --ruby: linear-gradient(#e35b64,#ac253e 44%,#78162f 49%,#b42a48 82%,#e15b66);
+  padding: 20px 15px 23px;
+  max-height: calc(100dvh - 26px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  overscroll-behavior: contain;
+  text-align: center;
+  border: 2px solid #f4cb7a;
+  background: radial-gradient(ellipse at 50% 0,#79323f80,transparent 60%),linear-gradient(145deg,#2d152d,#100c22 80%);
+  box-shadow: 0 0 0 3px #43172b,0 0 0 4px #e8c37a99,inset 0 0 0 4px #130c1a,inset 0 0 0 5px #f8dc9d55,0 16px 44px #08040dcc;
+}
+.wealth #eventDialog #eventText .copy-unit {overflow-wrap:anywhere}
+.wealth #eventDialog::backdrop {background:#0905189e;backdrop-filter:blur(2px)}
+.wealth #eventDialog .event-meta {
+  display:flex;align-items:center;gap:12px;margin:0 4px;
+  font:900 13px/1.5 var(--sans);color:var(--accent);letter-spacing:.06em;
+}
+.wealth #eventDialog .event-meta::before {
+  content:'';order:1;flex:1;height:1px;background:linear-gradient(90deg,#f1c78444,#ffedb9,#f1c78444);
+}
+.wealth #eventProgress {order:2;font-size:12px;color:#ffe5b1}
+.wealth #eventTitle {margin:12px 0 7px;font-weight:900;line-height:1.35;color:#ffebaf;text-shadow:0 2px 1px #751f30;outline:none}
+.wealth #eventText,.wealth #eventResult {
+  margin:0 auto 17px;padding:0 4px;overflow-wrap:anywhere;text-wrap:balance;
+  color:#fff2e3;font:700 clamp(13px,3.65vw,15px)/1.7 var(--sans);
+}
+.wealth #eventChoices {gap:10px}
+.wealth #eventChoices .choice {
+  border:2px solid #deb36e;border-radius:10px;overflow:hidden;
+  background:linear-gradient(#382235,#151127 80%);color:#fff3d7;text-align:center;
+}
+.wealth #eventChoices .choice img {
+  width:100%;aspect-ratio:3/2;object-fit:cover;border-bottom:1px solid #ddb372;
+}
+.wealth #eventChoices .choice-body {padding:10px 6px;gap:8px;color:inherit}
+.wealth #eventChoices .choice-body b {
+  display:block;margin-block:auto;font-weight:900;line-height:1.5;text-shadow:0 2px 1px #12091a;
+}
+.wealth #eventChoices .choice-body small {
+  display:grid;align-content:center;min-height:3.4em;margin:0;padding-top:6px;
+  border-top:1px solid #ffecc933;color:#eadcc9;font-size:12px;line-height:1.5;text-wrap:balance;
+}
+.wealth #eventChoices [data-stat] {display:flex;align-items:baseline;justify-content:space-between;width:min(100%,8em);margin:auto}
+.wealth #eventChoices [data-stat] strong {font-size:15px;color:#ff7db5}
+.wealth #eventChoices [data-stat="1"] strong {color:#72caff}
+.wealth #eventChoices [data-stat="2"] strong {color:#c6a0ff}
+.wealth #eventChoices [data-stat="3"] strong {color:#6fe4bc}
+.wealth #eventChoices [data-stat="4"] strong {color:#ffd273}
+.wealth #eventChoices [data-stat="5"] strong {color:#ff8e8c}
+.wealth #eventChoices .choice-action,.wealth #eventNext {
+  font:900 16px/1.5 var(--sans);letter-spacing:.08em;color:#fff7d9;text-shadow:0 2px #5f1025;
+  padding:7px 0;background:var(--ruby);border-top:1px solid #ffe7a4;
+}
+.wealth #eventChoices .selected {background:#501931;border-color:#fff1a9;box-shadow:0 0 13px #ffcc6e66}
+.wealth #eventChoices .selected .choice-action {
+  background:linear-gradient(#fff1b9,#efb552);color:#4f1b18;text-shadow:none;font-size:13px;line-height:24px;
+}
+.wealth #eventChoices .choice:disabled:not(.selected) {opacity:.55;filter:saturate(.45)}
+.wealth #eventChoices .choice:disabled:not(.selected) .choice-action {visibility:hidden}
+.wealth #eventResult:not([hidden]) {display:block!important;margin:19px 0 12px;border:0;color:#ffedcb}
+.wealth #eventNext {border:2px solid #ffe7a4;min-height:50px;font-size:18px;--press-base:#4c1026}
+@media (max-height: 690px), (max-width: 350px) {
+  .wealth #eventDialog {padding:13px 11px 17px}
+  .wealth #eventTitle {margin:7px 0 5px;font-size:20px}
+  .wealth #eventText,.wealth #eventResult:not([hidden]) {font-size:13px;line-height:1.55;margin-bottom:10px}
+  .wealth #eventResult:not([hidden]) {margin-top:13px}
+  .wealth #eventChoices .choice img {max-height:16dvh}
+  .wealth #eventChoices .choice-body {padding:6px 4px;gap:4px}
+  .wealth #eventChoices .choice-body b {font-size:14px}
+  .wealth #eventChoices .choice-body small {padding-top:4px;font-size:11px}
+  .wealth #eventChoices .choice-action {padding:5px 0}
+}
+
+/* 音量切替はタイトル、リール、二択、結末、演出一覧で共通。 */
+.wealth .phone button.sound-toggle {
+  display:inline-flex;align-items:center;justify-content:center;gap:4px;flex:none;
+  margin:0;padding:0 8px;width:76px;height:32px;min-height:0;border:1px solid #f4cb7a99;
+  border-radius:18px;color:#ffe3a5;background:#21152cef;box-shadow:inset 0 1px 3px #fff1;
+  font:800 11px/1 var(--sans);letter-spacing:.02em;white-space:nowrap;text-shadow:none;text-decoration:none;
+  cursor:pointer;touch-action:manipulation;
+}
+.wealth .phone .sound-toggle span {color:inherit;font:inherit;letter-spacing:inherit;margin:0}
+.wealth .phone .sound-toggle svg {width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.wealth .phone .sound-toggle[aria-pressed=false] {color:#e0d6e2;border-color:#d7c9dc77;background:#221831ed}
+.sound-toggle[aria-pressed=true] .cross,.sound-toggle[aria-pressed=false] .waves {display:none}
+.wealth .phone button.sound-toggle:focus-visible {outline:2px solid white;outline-offset:2px}
+.wealth .phone button.sound-toggle:active {filter:brightness(1.4)}
+.wealth .phone #entry .sound-toggle,.wealth .phone #ladderPanel .sound-toggle,.wealth .phone .showcase-panel .sound-toggle {
+  position:absolute;top:8px;right:14px;z-index:4;
+}
+.wealth .phone .showcase-panel .sound-toggle {top:calc(8px + env(safe-area-inset-top))}
+.wealth .phone .age-line {white-space:nowrap}
+.wealth .phone .age-line .sound-toggle {vertical-align:middle;margin:-5px 0 0 8px}
+.wealth .phone #eventDialog .event-meta {gap:6px}
+.wealth #eventDialog .event-meta .sound-toggle {order:3;margin-block:-5px}
+.wealth #eventDialog .event-meta .sound-toggle,.childhood #ladderPanel .sound-toggle {width:36px;padding:0}
+.wealth #eventDialog .event-meta .sound-toggle span,.childhood #ladderPanel .sound-toggle span {display:none}
+@media(max-width:350px){
+  .wealth .phone .age-line .sound-toggle {width:40px;padding:0}
+  .wealth .phone .age-line .sound-toggle span {display:none}
+  .wealth .phone #eventDialog .event-meta,.wealth .phone #eventProgress {font-size:11px;letter-spacing:0}
+}
+
+/* 初恋の「思いやり +15」も枠の中に収める。 */
+.childhood #start #preview .mini-reel {padding-inline:4px;gap:2px}
+.childhood #start #preview .mini-reel span {font-size:clamp(10px,2.75cqw,12px);letter-spacing:0}
+.childhood #start #preview .mini-reel b {font-size:clamp(15px,4.8cqw,21px)}
